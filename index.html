@@ -1,0 +1,2756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ramosu</title>
+    <meta name="viewport" content="width=device-width" />
+    <link href="/dist/stylesheet/critical.min.css" rel="stylesheet"/>
+    <link media="(max-width: 767px)" href="/dist/stylesheet/mobile.min.css" rel="stylesheet"/>
+    <link media="(min-width: 768px) and (max-width: 1024px)" href="/css/tablet.css" rel="stylesheet"/>
+    <link media="(min-width: 1025px) and (max-width: 1366px)" href="/css/small-desktop.css" rel="stylesheet"/>
+    <link media="(min-width: 1367px)" href="/dist/stylesheet/desktop.min.css" rel="stylesheet"/>
+
+    <link rel="preload" href="/dist/stylesheet/style-swiper.min.css" as="style">
+    <link rel="stylesheet" href="/dist/stylesheet/style-swiper.min.css">
+
+<!--    <link rel="stylesheet" href="/dist/stylesheet/lucide.min.css" media="print" onload="this.media='all'">-->
+    <script src="/dist/javascript/swiper.min.js" type="text/javascript" defer></script>
+    <script src="/dist/javascript/init.min.js" type="text/javascript" defer></script>
+
+<!--    -->
+<!--    <script src="/js/enquire.js" type="text/javascript" defer></script>-->
+</head>
+<body>
+    <div class="page-wrapper">
+    <header>
+        <div class="header-content">
+            <nav class="tabbar">
+                <ul>
+                    <li>
+                        <a href="#" title="Головна">
+                            <i class="tabbar-home"></i>
+                            <span>Головна</span>
+                        </a>
+                    </li>
+                    <li><a href="#" title="Каталог"><i class="tabbar-catalogue"></i><span>Каталог</span></a></li>
+                    <li><a href="#" title="Обране"><i class="tabbar-favorite"></i><span>Обране</span></a></li>
+                    <li class="active">
+                        <a href="#" title="Кошик">
+                            <div class="tabbar-active-marker">1</div>
+                            <i class="tabbar-basket"></i>
+                            <span>Кошик</span>
+                        </a>
+                    </li>
+                    <li><a href="#" title="Кабінет"><i class="tabbar-account"></i><span>Кабінет</span></a></li>
+                </ul>
+            </nav>
+            <div class="swiper swiper-menu">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide menu">
+                        <a href="#" title="Close Menu" class="close"></a>
+                        <nav>
+                            <ul class="main-menu">
+                                <!-- Mobile -->
+                                <li class="mobile"><a href="#" title="Блог">Блог</a></li>
+                                <li class="mobile"><a href="#" title="Про нас">Про нас</a></li>
+                                <li class="mobile"><a href="#" title="Контакти">Контакти</a></li>
+                                <li class="mobile"><a href="#" title="Консультація">Консультація</a></li>
+                                <!-- Mobile -->
+                                <!-- Tablet -->
+                                <li class="tablet"><a href="#" title="Бестселери">Бестселери</a></li>
+                                <li class="tablet"><a href="#" title="Новинки">Новинки</a></li>
+                                <li class="tablet">
+                                    <a href="#" title="Макіяж">Макіяж</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Кушони ВС для обличчя">Кушони ВС для обличчя</a></li>
+                                                    <li><a href="#" title="ВВ-креми для обличчя">ВВ-креми для обличчя</a></li>
+                                                    <li><a href="#" title="СС-креми для обличчя">СС-креми для обличчя</a></li>
+                                                    <li><a href="#" title="Догляд для губ">Догляд для губ</a></li>
+                                                    <li><a href="#" title="Демакіяж">Демакіяж</a></li>
+                                                </ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="tablet">
+                                    <a href="#" title="Обличчя">Обличчя</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li>
+                                                        <a href="#" title="Очищувальні засоби">Очищувальні засоби</a>
+                                                        <ul>
+                                                            <li><a href="#" title="Гелі для вмивання">Гелі для вмивання</a></li>
+                                                            <li><a href="#" title="Пінки для вмивання">Пінки для вмивання</a></li>
+                                                            <li><a href="#" title="Емульсії для вмивання">Емульсії для вмивання</a></li>
+                                                        </ul>
+                                                    </li>
+                                                    <li><a href="#" title="Пілінги для обличчя">Пілінги для обличчя</a></li>
+                                                    <li>
+                                                        <a href="#" title="Догляд для очей">Догляд для очей</a>
+                                                        <ul>
+                                                            <li><a href="#" title="Патчі під очі">Патчі під очі</a></li>
+                                                            <li><a href="#" title="Креми та сироватки">Креми та сироватки</a></li>
+                                                        </ul>
+                                                    </li>
+                                                    <li><a href="#" title="Патчі під очі">Патчі під очі</a></li>
+                                                    <li><a href="#" title="Тонери для обличчя">Тонери для обличчя</a></li>
+                                                    <li><a href="#" title="Сироватки">Сироватки</a></li>
+                                                    <li><a href="#" title="Креми для обличчя">Креми для обличчя</a></li>
+                                                    <li>
+                                                        <a href="#" title="Маски для обличчя">Маски для обличчя</a>
+                                                        <ul>
+                                                            <li><a href="#" title="Крем-маски">Крем-маски</a></li>
+                                                            <li><a href="#" title="Ліфтинг-маски">Ліфтинг-маски</a></li>
+                                                            <li><a href="#" title="Маски для карбоксітерапії">Маски для карбоксітерапії</a></li>
+                                                            <li><a href="#" title="Тканинні та гідрогелеві маски">Тканинні та гідрогелеві маски</a></li>
+                                                        </ul>
+                                                    </li>
+                                                    <li><a href="#" title="Для корекції овалу обличчя">Для корекції овалу обличчя</a></li>
+                                                    <li><a href="#" title="Міні-версії товарів">Міні-версії товарів</a></li>
+                                                </ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="tablet">
+                                    <a href="#" title="Волосся">Волосся</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Шампуні для волосся">Шампуні для волосся</a></li>
+                                                    <li><a href="#" title="Кондиціонери, бальзами, маски">Кондиціонери, бальзами, маски</a></li>
+                                                    <li><a href="#" title="Термозахист">Термозахист</a></li>
+                                                    <li><a href="#" title="Засоби від випадіння">Засоби від випадіння</a></li>
+                                                    <li><a href="#" title="Для фарбованого волосся">Для фарбованого волосся</a></li>
+                                                    <li><a href="#" title="Для пошкодженого волосся">Для пошкодженого волосся</a></li>
+                                                    <li><a href="#" title="Для жирної шкіри голови">Для жирної шкіри голови</a></li>
+                                                    <li><a href="#" title="Тоніки й ампули для волосся">Тоніки й ампули для волосся</a></li>
+                                                    <li><a href="#" title="Щітки та гребінці">Щітки та гребінці</a></li>
+                                                </ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="tablet">
+                                    <a href="#" title="Тіло">Тіло</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Парфумовані місти для тіла">Парфумовані місти для тіла</a></li>
+                                                    <li><a href="#" title="Скраби для тіла">Скраби для тіла</a></li>
+                                                    <li><a href="#" title="Лосьйони для тіла">Лосьйони для тіла</a></li>
+                                                    <li><a href="#" title="Гелі для душу">Гелі для душу</a></li>
+                                                    <li><a href="#" title="Антицелюлітні засоби">Антицелюлітні засоби</a></li>
+                                                    <li><a href="#" title="Догляд за шкірою рук">Догляд за шкірою рук</a></li>
+                                                </ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="tablet"><a href="#" title="Мезоролери">Мезоролери</a></li>
+                                <li class="tablet">
+                                    <a href="#" title="Акції">Акції</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Акції для обличчя">Акції для обличчя</a></li>
+                                                    <li><a href="#" title="Набори для обличчя">Набори для обличчя</a></li>
+                                                    <li><a href="#" title="Акції для тіла">Акції для тіла</a></li>
+                                                    <li><a href="#" title="Подарункові набори">Подарункові набори</a></li>
+                                                </ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="tablet">
+                                    <a href="#" title="Бренди">Бренди</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="ANACIS">ANACIS</a></li>
+                                                    <li><a href="#" title="ANILLO">ANILLO</a></li>
+                                                    <li><a href="#" title="CURLY SHYLL">CURLY SHYLL</a></li>
+                                                    <li><a href="#" title="DEBEAUS">DEBEAUS</a></li>
+                                                    <li><a href="#" title="DERMALINE">DERMALINE</a></li>
+                                                    <li><a href="#" title="Dr.Ceuracle">Dr.Ceuracle</a></li>
+                                                    <li><a href="#" title="Dr.HEDISON">Dr.HEDISON</a></li>
+                                                    <li><a href="#" title="Medicube">Medicube</a></li>
+                                                    <li><a href="#" title="NEEDLY">NEEDLY</a></li>
+                                                    <li><a href="#" title="PRO YOU Professional">PRO YOU Professional</a></li>
+                                                    <li><a href="#" title="RAMOSU">RAMOSU</a></li>
+                                                    <li><a href="#" title="RATED GREEN">RATED GREEN</a></li>
+                                                </ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Tablet -->
+                                <!-- Desktop -->
+                                <li class="desktop"><a href="#" title="Бестселери">Бестселери</a></li>
+                                <li class="desktop"><a href="#" title="Новинки">Новинки</a></li>
+                                <li class="desktop">
+                                    <a href="#" title="Макіяж">Макіяж</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Переглянути все">Переглянути все</a></li>
+                                                    <li><a href="#" title="Кушони для обличчя">Кушони для обличчя</a></li>
+                                                    <li><a href="#" title="BB-креми для обличчя">BB-креми для обличчя</a></li>
+                                                    <li><a href="#" title="CC-креми для обличчя">CC-креми для обличчя</a></li>
+                                                    <li><a href="#" title="Догляд для губ">Догляд для губ</a></li>
+                                                    <li><a href="#" title="Демакіяж">Демакіяж</a></li>
+                                                </ul>
+                                            </nav>
+                                            <div class="sub-menu-image">
+                                                <picture>
+                                                    <source
+                                                            media="(min-width: 1366px)"
+                                                            type="image/webp"
+                                                            srcset="
+                                               /img/menu/makeup_1x.webp 1x,
+                                               /img/menu/makeup_2x.webp 2x,
+                                               /img/menu/makeup_3x.webp 3x,
+                                               /img/menu/makeup_4x.webp 4x
+                                               ">
+                                                    <img fetchpriority="high" loading="eager" src="/img/menu/makeup.png" alt="Makeup" />
+                                                </picture>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="desktop two-columns-menu">
+                                    <a href="#" title="Обличчя">Обличчя</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Переглянути все">Переглянути все</a></li>
+                                                    <li>
+                                                        <a href="#" title="Очищувальні засоби">Очищувальні засоби</a>
+                                                        <ul>
+                                                            <li><a href="#" title="Гелі для вмивання">Гелі для вмивання</a></li>
+                                                            <li><a href="#" title="Пінки для вмивання">Пінки для вмивання</a></li>
+                                                            <li><a href="#" title="Емульсії для вмивання">Емульсії для вмивання</a></li>
+                                                        </ul>
+                                                    </li>
+                                                    <li><a href="#" title="Пілінги для обличчя">Пілінги для обличчя</a></li>
+                                                    <li>
+                                                        <a href="#" title="Догляд для очей">Догляд для очей</a>
+                                                        <ul>
+                                                            <li><a href="#" title="Патчі під очі">Патчі під очі</a></li>
+                                                            <li><a href="#" title="Креми та сироватки">Креми та сироватки</a></li>
+                                                        </ul>
+                                                    </li>
+                                                    <li><a href="#" title="Тонери для обличчя">Тонери для обличчя</a></li>
+                                                    <li><a href="#" title="Сироватки">Сироватки</a></li>
+                                                    <li><a href="#" title="Креми для обличчя">Креми для обличчя</a></li>
+                                                    <li><a href="#" title="Сонцезахисні креми для обличчя">Сонцезахисні креми для обличчя</a></li>
+                                                    <li>
+                                                        <a href="#" title="Маски для обличчя">Маски для обличчя</a>
+                                                        <ul>
+                                                            <li><a href="#" title="Крем-маски">Крем-маски</a></li>
+                                                            <li><a href="#" title="Ліфтинг-маски">Ліфтинг-маски</a></li>
+                                                            <li><a href="#" title="Маски для карбоксі терапії">Маски для карбоксі терапії</a></li>
+                                                            <li><a href="#" title="Тканинні та гідрогелеві маски">Тканинні та гідрогелеві маски</a></li>
+                                                        </ul>
+                                                    </li>
+                                                    <li><a href="#" title="Для корекції овалу обличчя">Для корекції овалу обличчя</a></li>
+                                                    <li><a href="#" title="Міні-версії товарів">Міні-версії товарів</a></li>
+                                                </ul>
+                                            </nav>
+                                            <div class="sub-menu-image">
+                                                <picture>
+                                                    <source
+                                                            media="(min-width: 1366px)"
+                                                            type="image/webp"
+                                                            srcset="
+                                               /img/menu/face_1x.webp 1x,
+                                               /img/menu/face_2x.webp 2x,
+                                               /img/menu/face_3x.webp 3x,
+                                               /img/menu/face_4x.webp 4x
+                                               ">
+                                                    <img fetchpriority="high" loading="eager" src="/img/menu/face.png" alt="Hero" />
+                                                </picture>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="desktop two-columns-menu">
+                                    <a href="#" title="Волосся">Волосся</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Переглянути все">Переглянути все</a></li>
+                                                    <li><a href="#" title="Шампуні для волосся">Шампуні для волосся</a></li>
+                                                    <li><a href="#" title="Кондиціонери, бальзами, маски">Кондиціонери, бальзами, маски</a></li>
+                                                    <li><a href="#" title="Термозахист">Термозахист</a></li>
+                                                    <li><a href="#" title="Засоби від випадіння">Засоби від випадіння</a></li>
+                                                    <li><a href="#" title="Для фарбованого волосся">Для фарбованого волосся</a></li>
+                                                    <li><a href="#" title="Для пошкодженого волосся">Для пошкодженого волосся</a></li>
+                                                    <li><a href="#" title="Для жирної шкіри голови">Для жирної шкіри голови</a></li>
+                                                    <li><a href="#" title="Тоніки й ампули для волосся">Тоніки й ампули для волосся</a></li>
+                                                    <li><a href="#" title="Щітки та гребінці">Щітки та гребінці</a></li>
+                                                </ul>
+                                            </nav>
+                                            <div class="sub-menu-image">
+                                                <picture>
+                                                    <source
+                                                            media="(min-width: 1366px)"
+                                                            type="image/webp"
+                                                            srcset="
+                                               /img/menu/hair_1x.webp 1x,
+                                               /img/menu/hair_2x.webp 2x,
+                                               /img/menu/hair_3x.webp 3x,
+                                               /img/menu/hair_4x.webp 4x
+                                               ">
+                                                    <img fetchpriority="high" loading="eager" src="/img/menu/hair.png" alt="Hero" />
+                                                </picture>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="desktop">
+                                    <a href="#" title="Тіло">Тіло</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Переглянути все">Переглянути все</a></li>
+                                                    <li><a href="#" title="Парфумовані місти для тіла">Парфумовані місти для тіла</a></li>
+                                                    <li><a href="#" title="Скраби для тіла">Скраби для тіла</a></li>
+                                                    <li><a href="#" title="Лосьйони для тіла">Лосьйони для тіла</a></li>
+                                                    <li><a href="#" title="Гелі для душу">Гелі для душу</a></li>
+                                                    <li><a href="#" title="Антицелюлітні засоби">Антицелюлітні засоби</a></li>
+                                                    <li><a href="#" title="Догляд за шкірою рук">Догляд за шкірою рук</a></li>
+                                                </ul>
+                                            </nav>
+                                            <div class="sub-menu-image">
+                                                <picture>
+                                                    <source
+                                                            media="(min-width: 1366px)"
+                                                            type="image/webp"
+                                                            srcset="
+                                               /img/menu/body_1x.webp 1x,
+                                               /img/menu/body_2x.webp 2x,
+                                               /img/menu/body_3x.webp 3x,
+                                               /img/menu/body_4x.webp 4x
+                                               ">
+                                                    <img fetchpriority="high" loading="eager" src="/img/menu/body.png" alt="Hero" />
+                                                </picture>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="desktop">
+                                    <a href="#" title="Акції">Акції</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Переглянути все">Переглянути все</a></li>
+                                                    <li><a href="#" title="Акції для обличчя">Акції для обличчя</a></li>
+                                                    <li><a href="#" title="Набори для обличчя">Набори для обличчя</a></li>
+                                                    <li><a href="#" title="Акції для тіла">Акції для тіла</a></li>
+                                                    <li><a href="#" title="Подарункові набори">Подарункові набори</a></li>
+                                                </ul>
+                                            </nav>
+                                            <div class="sub-menu-image">
+                                                <picture>
+                                                    <source
+                                                            media="(min-width: 1366px)"
+                                                            type="image/webp"
+                                                            srcset="
+                                               /img/menu/promotions_1x.webp 1x,
+                                               /img/menu/promotions_2x.webp 2x,
+                                               /img/menu/promotions_3x.webp 3x,
+                                               /img/menu/promotions_4x.webp 4x
+                                               ">
+                                                    <img fetchpriority="high" loading="eager" src="/img/menu/promotions.png" alt="Hero" />
+                                                </picture>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="desktop"><a href="#" title="Мезоролери">Мезоролери</a></li>
+                                <li class="desktop two-columns-menu">
+                                    <a href="#" title="Бренди">Бренди</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Переглянути все">Переглянути все</a></li>
+                                                    <li><a href="#" title="ANACIS">ANACIS</a></li>
+                                                    <li><a href="#" title="ANILLO">ANILLO</a></li>
+                                                    <li><a href="#" title="CURLY SHYLL">CURLY SHYLL</a></li>
+                                                    <li><a href="#" title="DEBEAUS">DEBEAUS</a></li>
+                                                    <li><a href="#" title="DERMALINE">DERMALINE</a></li>
+                                                    <li><a href="#" title="Dr.HEDISON">Dr.HEDISON</a></li>
+                                                    <li><a href="#" title="Medicube">Medicube</a></li>
+                                                    <li><a href="#" title="NEEDLY">NEEDLY</a></li>
+                                                    <li><a href="#" title="PRO YOU Professional">PRO YOU Professional</a></li>
+                                                    <li><a href="#" title="RATED GREEN">RATED GREEN</a></li>
+                                                </ul>
+                                            </nav>
+                                            <div class="sub-menu-image">
+                                                <picture>
+                                                    <source
+                                                            media="(min-width: 1366px)"
+                                                            type="image/webp"
+                                                            srcset="
+                                               /img/menu/brands_1x.webp 1x,
+                                               /img/menu/brands_2x.webp 2x,
+                                               /img/menu/brands_3x.webp 3x,
+                                               /img/menu/brands_4x.webp 4x
+                                               ">
+                                                    <img fetchpriority="high" loading="eager" src="/img/menu/brands.png" alt="Hero" />
+                                                </picture>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Desktop -->
+                            </ul>
+                            <ul class="secondary-menu">
+                                <!-- Mobile -->
+                                <li class="mobile"><a href="#" title="Акції">Акції</a></li>
+                                <li class="mobile"><a href="#" title="Доставка та оплата">Доставка та оплата</a></li>
+                                <li class="mobile"><a href="#" title="Сертифікати">Сертифікати</a></li>
+                                <li class="mobile"><a href="#" title="Корпоративні подарунки">Корпоративні подарунки</a></li>
+                                <li class="mobile"><a href="#" title="Програма лояльності">Програма лояльності</a></li>
+                                <!-- Mobile -->
+                                <!-- Tablet -->
+                                <li class="tablet"><a href="#" title="Контакти">Контакти</a></li>
+                                <li class="tablet"><a href="#" title="Блог">Блог</a></li>
+                                <li class="tablet"><a href="#" title="Про нас">Про нас</a></li>
+                                <li class="tablet"><a href="#" title="Консультація">Консультація</a></li>
+                                <li class="tablet"><a href="#" title="Акції">Акції</a></li>
+                                <li class="tablet"><a href="#" title="Доставка та оплата">Доставка та оплата</a></li>
+                                <li class="tablet"><a href="#" title="Сертифікати">Сертифікати</a></li>
+                                <li class="tablet"><a href="#" title="Корпоративні подарунки">Корпоративні подарунки</a></li>
+                                <li class="tablet"><a href="#" title="Програма лояльності">Програма лояльності</a></li>
+                                <!-- Tablet -->
+                                <!-- Desktop -->
+                                <li class="desktop">
+                                    <a href="#" title="Про компанію">Про компанію</a>
+                                    <div class="sub-menu-wrapper">
+                                        <div class="sub-menu-inner-wrapper">
+                                            <nav>
+                                                <ul>
+                                                    <li><a href="#" title="Блог">Блог</a></li>
+                                                    <li><a href="#" title="Про нас">Про нас</a></li>
+                                                    <li><a href="#" title="Контакти">Контакти</a></li>
+                                                    <li><a href="#" title="Консультація">Консультація</a></li>
+                                                    <li><a href="#" title="Програма лояльності">Програма лояльності</a></li>
+                                                    <li><a href="#" title="Сертифікати">Сертифікати</a></li>
+                                                </ul>
+                                            </nav>
+                                            <div class="sub-menu-image">
+                                                <picture>
+                                                    <source
+                                                            media="(min-width: 1366px)"
+                                                            type="image/webp"
+                                                            srcset="
+                                               /img/menu/about-company_1x.webp 1x,
+                                               /img/menu/about-company_2x.webp 2x,
+                                               /img/menu/about-company_3x.webp 3x,
+                                               /img/menu/about-company_4x.webp 4x
+                                               ">
+                                                    <img fetchpriority="high" loading="eager" src="/img/menu/about-company.png" alt="Hero" />
+                                                </picture>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <!-- Desktop -->
+                            </ul>
+                        </nav>
+                        <div class="contact-callme">
+                      <span class="phone">
+                          <i></i>+38 (067) 108 04 27
+                      </span>
+                            <button type="button" name="Call Me">Передзвоніть мені</button>
+                        </div>
+                        <div class="share">
+                            <a href="#" title="" class="instagram"></a>
+                            <a href="#" title="" class="telegram"></a>
+                            <a href="#" title="" class="youtube"></a>
+                            <a href="#" title="" class="facebook"></a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide content">
+                        <div class="menu-button">
+                            <i class="bar"></i>
+                            <!--                          <div class="bar"></div>-->
+                            <!--                          <div class="bar"></div>-->
+                            <!--                          <div class="bar"></div>-->
+                        </div>
+                        <div class="search-wrapper">
+                            <label for="search"></label>
+                            <input id="search" type="text" name="search" value="" placeholder="" class="search-input" required/><!-- Do not remove placeholder -->
+                            <a href="#" title="Phone" class="phone"><img src="img/icons/phone.svg" alt="Phone" /></a>
+                            <a href="#" title="Search" class="search mobile"><img src="img/icons/tabler_search.svg" alt="Search" /></a>
+                            <a href="#" title="Favorite" class="favorite"><img src="img/icons/favorite.svg" alt="Favorite" /></a>
+                            <a href="#" title="Account" class="account"><img src="img/icons/account.svg" alt="Account" /></a>
+                            <a href="#" title="Basket" class="basket"><img src="img/icons/basket.svg" alt="Basket" /></a>
+                        </div>
+                        <div class="swiper swiper-hero">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="hero-title">
+                                        <h1>Антивікoвий Кpeм з Інкaпcульoвaним Рeтинoлoм</h1>
+                                        <h2>Спробуйте ефективний засіб із нелипкою текстурою проти зморшок, в’ялості, нерівного тону та сухості шкіри.</h2>
+                                        <a href="#" title="Дізнатись більше" class="more"><span>Дізнатись більше</span></a>
+                                    </div>
+                                    <!--                              <div class="hero-slider-image">-->
+                                    <!--                                  <picture>-->
+                                    <!--                                      <source-->
+                                    <!--                                              media="(max-width: 767px)"-->
+                                    <!--                                              type="image/webp"-->
+                                    <!--                                              srcset="-->
+                                    <!--                                           /img/hero/376/1/hero-1_1x.webp 1x,-->
+                                    <!--                                           /img/hero/376/1/hero-1_2x.webp 2x,-->
+                                    <!--                                           /img/hero/376/1/hero-1_3x.webp 3x,-->
+                                    <!--                                           /img/hero/376/1/hero-1_4x.webp 4x-->
+                                    <!--                                           ">-->
+                                    <!--                                      <source-->
+                                    <!--                                              media="(min-width: 768px) and (max-width: 1365px)"-->
+                                    <!--                                              type="image/webp"-->
+                                    <!--                                              srcset="-->
+                                    <!--                                           /img/hero/1024/1/hero_1x.webp 1x,-->
+                                    <!--                                           /img/hero/1024/1/hero_2x.webp 2x,-->
+                                    <!--                                           /img/hero/1024/1/hero_3x.webp 3x,-->
+                                    <!--                                           /img/hero/1024/1/hero_4x.webp 4x-->
+                                    <!--                                           ">-->
+                                    <!--                                      <source-->
+                                    <!--                                              media="(min-width: 1366px) and (max-width: 1919px)"-->
+                                    <!--                                              type="image/webp"-->
+                                    <!--                                              srcset="-->
+                                    <!--                                           /img/hero/1440/1/hero-1-1440_1x.webp 1x,-->
+                                    <!--                                           /img/hero/1440/1/hero-1-1440_2x.webp 2x,-->
+                                    <!--                                           /img/hero/1440/1/hero-1-1440_3x.webp 3x,-->
+                                    <!--                                           /img/hero/1440/1/hero-1-1440_4x.webp 4x-->
+                                    <!--                                           ">-->
+                                    <!--                                      <source-->
+                                    <!--                                              media="(min-width: 1920px)"-->
+                                    <!--                                              type="image/webp"-->
+                                    <!--                                              srcset="-->
+                                    <!--                                           /img/hero/1920/1/hero-1-1920_1x.webp 1x,-->
+                                    <!--                                           /img/hero/1920/1/hero-1-1920_2x.webp 2x,-->
+                                    <!--                                           /img/hero/1920/1/hero-1-1920_3x.webp 3x,-->
+                                    <!--                                           /img/hero/1920/1/hero-1-1920_4x.webp 4x-->
+                                    <!--                                           ">-->
+                                    <!--                                      <img fetchpriority="high" loading="eager" src="/img/hero/1920/1/hero-1-1920.webp" alt="Hero" />-->
+                                    <!--                                  </picture>-->
+                                    <!--                              </div>-->
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="hero-title">
+                                        <h1>Антивікoвий Кpeм з Інкaпcульoвaним Рeтинoлoм</h1>
+                                        <h2>Спробуйте ефективний засіб із нелипкою текстурою проти зморшок, в’ялості, нерівного тону та сухості шкіри.</h2>
+                                        <a href="#" title="Дізнатись більше" class="more"><span>Дізнатись більше</span></a>
+                                    </div>
+                                    <!--                              <div class="hero-slider-image">-->
+                                    <!--                                  <picture>-->
+                                    <!--                                      <source-->
+                                    <!--                                              media="(max-width: 767px)"-->
+                                    <!--                                              type="image/webp"-->
+                                    <!--                                              srcset="-->
+                                    <!--                                           /img/hero/376/1/hero-1_1x.webp 1x,-->
+                                    <!--                                           /img/hero/376/1/hero-1_2x.webp 2x,-->
+                                    <!--                                           /img/hero/376/1/hero-1_3x.webp 3x,-->
+                                    <!--                                           /img/hero/376/1/hero-1_4x.webp 4x-->
+                                    <!--                                           ">-->
+                                    <!--                                      <source-->
+                                    <!--                                              media="(min-width: 768px) and (max-width: 1365px)"-->
+                                    <!--                                              type="image/webp"-->
+                                    <!--                                              srcset="-->
+                                    <!--                                           /img/hero/1024/1/hero_1x.webp 1x,-->
+                                    <!--                                           /img/hero/1024/1/hero_2x.webp 2x,-->
+                                    <!--                                           /img/hero/1024/1/hero_3x.webp 3x,-->
+                                    <!--                                           /img/hero/1024/1/hero_4x.webp 4x-->
+                                    <!--                                           ">-->
+                                    <!--                                      <source-->
+                                    <!--                                              media="(min-width: 1366px) and (max-width: 1919px)"-->
+                                    <!--                                              type="image/webp"-->
+                                    <!--                                              srcset="-->
+                                    <!--                                           /img/hero/1440/1/hero-1-1440_1x.webp 1x,-->
+                                    <!--                                           /img/hero/1440/1/hero-1-1440_2x.webp 2x,-->
+                                    <!--                                           /img/hero/1440/1/hero-1-1440_3x.webp 3x,-->
+                                    <!--                                           /img/hero/1440/1/hero-1-1440_4x.webp 4x-->
+                                    <!--                                           ">-->
+                                    <!--                                      <source-->
+                                    <!--                                              media="(min-width: 1920px)"-->
+                                    <!--                                              type="image/webp"-->
+                                    <!--                                              srcset="-->
+                                    <!--                                           /img/hero/1920/1/hero-1-1920_1x.webp 1x,-->
+                                    <!--                                           /img/hero/1920/1/hero-1-1920_2x.webp 2x,-->
+                                    <!--                                           /img/hero/1920/1/hero-1-1920_3x.webp 3x,-->
+                                    <!--                                           /img/hero/1920/1/hero-1-1920_4x.webp 4x-->
+                                    <!--                                           ">-->
+                                    <!--                                      <img fetchpriority="high" loading="eager" src="/img/hero/1920/1/hero-1-1920.webp" alt="Hero" />-->
+                                    <!--                                  </picture>-->
+                                    <!--                              </div>-->
+                                </div>
+                            </div>
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-pagination swiper-hero-swiper-pagination"></div>
+                            <div id="fraction" class="swiper-fraction"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="bestsellers">
+            <div class="section-content">
+                <div class="section-hero">
+                    <a href="#" title="" class="picture-container">
+                        <picture class="section-picture">
+                            <source
+                                    media="(min-width: 768px) and (max-width: 1024px)"
+                                    type="image/webp"
+                                    data-srcset="/img/bestsellers/bestsellers-hero.jpg,
+                                                       /img/bestsellers/bestsellers-hero-1024_1x.webp 1x,
+                                                       /img/bestsellers/bestsellers-hero-1024_2x.webp 2x,
+                                                       /img/bestsellers/bestsellers-hero-1024_3x.webp 3x,
+                                                       /img/bestsellers/bestsellers-hero-1024_4x.webp 4x
+                                                       ">
+                            <source
+                                    media="(min-width: 1025px)"
+                                    type="image/webp"
+                                    data-srcset="
+                                                       /img/bestsellers/bestsellers-hero-1440_1x.webp 1x,
+                                                       /img/bestsellers/bestsellers-hero-1440_2x.webp 2x,
+                                                       /img/bestsellers/bestsellers-hero-1440_3x.webp 3x,
+                                                       /img/bestsellers/bestsellers-hero-1440_4x.webp 4x
+                                                       ">
+                            <!--                      <img src="/img/bestsellers/bestsellers-hero.jpg" alt="Bestsellers Hero" />-->
+                            <img loading="lazy" data-src="/img/bestsellers/bestsellers-hero-1440.jpg" alt="Bestsellers Hero" />
+                        </picture>
+                    </a>
+                    <div class="picture-container__progress-bar"></div>
+                </div>
+                <div class="section-inner-content">
+                    <h2>Хіти продажів</h2>
+                    <a href="#" title="Дивитись Все">Дивитись Все</a>
+                    <div class="swiper swiper-section bestsellers-swiper-section">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <h4><a href="#" title="Debeus">Debeus</a></h4>
+                                <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Aнтивікoвa cиpoвaткa</a></h2>
+                                <span>для глибoкoї peвітaлізaції зі cпікулoю тa цeліcoмaми</span>
+                                <div class="product-image">
+                                    <a href="#" title="" class="bestseller-badge">
+                                        <span>ХІТ</span>
+                                    </a>
+                                    <a href="#" title="" class="discount-badge">
+                                        <span>-20%</span>
+                                    </a>
+                                    <a href="#" title="" class="add-to-favorite"></a>
+                                    <a href="#" title="" class="picture-container">
+                                        <picture class="section-picture">
+                                            <source
+                                                    media="(max-width: 767px)"
+                                                    type="image/webp"
+                                                    data-srcset="
+                                                   /img/bestsellers/1/bestsellers-1-376_1x.webp 1x,
+                                                   /img/bestsellers/1/bestsellers-1-376_2x.webp 2x,
+                                                   /img/bestsellers/1/bestsellers-1-376_3x.webp 3x,
+                                                   /img/bestsellers/1/bestsellers-1-376_4x.webp 4x
+                                                   ">
+                                            <source
+                                                    media="(min-width: 768px) and (max-width: 1024px)"
+                                                    type="image/webp"
+                                                    data-srcset="
+                                                   /img/bestsellers/1/bestsellers-1-1024_1x.webp 1x,
+                                                   /img/bestsellers/1/bestsellers-1-1024_2x.webp 2x,
+                                                   /img/bestsellers/1/bestsellers-1-1024_3x.webp 3x,
+                                                   /img/bestsellers/1/bestsellers-1-1024_4x.webp 4x
+                                                   ">
+                                            <source
+                                                    media="(min-width: 1025px)"
+                                                    type="image/webp"
+                                                    data-srcset="
+                                                   /img/bestsellers/1/bestsellers-1-1440_1x.webp 1x,
+                                                   /img/bestsellers/1/bestsellers-1-1440_2x.webp 2x,
+                                                   /img/bestsellers/1/bestsellers-1-1440_3x.webp 3x,
+                                                   /img/bestsellers/1/bestsellers-1-1440_4x.webp 4x
+                                                   ">
+                                            <img loading="lazy" data-src="/img/bestsellers/1/bestsellers-1-1440.jpg" alt="MDN" />
+                                        </picture>
+                                    </a>
+                                    <div class="picture-container__progress-bar"></div>
+                                </div>
+                                <div class="product-description">
+                                    <div class="product-propherties">
+                                        <div class="proptherties">
+                                            <span>30 мл</span>
+                                        </div>
+                                        <div class="price">
+                                            <span class="new-price">2 510 гpн</span>
+                                            <span class="old-price">1 650 грн</span>
+                                        </div>
+                                    </div>
+                                    <a href="#" title="Add To Cart" class="add-to-cart"></a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <h4><a href="#" title="Debeus">Debeus</a></h4>
+                                <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Aнтивікoвa cиpoвaткa</a></h2>
+                                <span>для глибoкoї peвітaлізaції зі cпікулoю тa цeліcoмaми</span>
+                                <div class="product-image">
+                                    <a href="#" title="" class="bestseller-badge">
+                                        <span>ХІТ</span>
+                                    </a>
+                                    <a href="#" title="" class="discount-badge">
+                                        <span>-20%</span>
+                                    </a>
+                                    <a href="#" title="" class="add-to-favorite"></a>
+                                    <a href="#" title="" class="picture-container">
+                                        <picture class="section-picture">
+                                            <source
+                                                    media="(max-width: 767px)"
+                                                    type="image/webp"
+                                                    data-srcset="
+                                                   /img/bestsellers/2/bestsellers-2-376_1x.webp 1x,
+                                                   /img/bestsellers/2/bestsellers-2-376_2x.webp 2x,
+                                                   /img/bestsellers/2/bestsellers-2-376_3x.webp 3x,
+                                                   /img/bestsellers/2/bestsellers-2-376_4x.webp 4x
+                                                   ">
+                                            <source
+                                                    media="(min-width: 768px) and (max-width: 1024px)"
+                                                    type="image/webp"
+                                                    data-srcset="
+                                                   /img/bestsellers/2/bestsellers-2-1024_1x.webp 1x,
+                                                   /img/bestsellers/2/bestsellers-2-1024_2x.webp 2x,
+                                                   /img/bestsellers/2/bestsellers-2-1024_3x.webp 3x,
+                                                   /img/bestsellers/2/bestsellers-2-1024_4x.webp 4x
+                                                   ">
+                                            <source
+                                                    media="(min-width: 1025px)"
+                                                    type="image/webp"
+                                                    data-srcset="
+                                                   /img/bestsellers/2/bestsellers-2-1440_1x.webp 1x,
+                                                   /img/bestsellers/2/bestsellers-2-1440_2x.webp 2x,
+                                                   /img/bestsellers/2/bestsellers-2-1440_3x.webp 3x,
+                                                   /img/bestsellers/2/bestsellers-2-1440_4x.webp 4x
+                                                   ">
+                                            <img loading="lazy" data-src="/img/bestsellers/2/bestsellers-2-1440.jpg" alt="MDN" />
+                                        </picture>
+                                    </a>
+                                    <div class="picture-container__progress-bar"></div>
+                                </div>
+                                <div class="product-description">
+                                    <div class="product-propherties">
+                                        <div class="proptherties">
+                                            <span>30 мл</span>
+                                        </div>
+                                        <div class="price">
+                                            <span class="new-price">2 510 гpн</span>
+                                            <span class="old-price">1 650 грн</span>
+                                        </div>
+                                    </div>
+                                    <a href="#" title="Add To Cart" class="add-to-cart"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-pagination bestsellers-section-pagination">
+                    <div class="swiper-button-prev bestsellers-swiper-button-prev"></div>
+                    <div class="swiper-button-next bestsellers-swiper-button-next"></div>
+                </div>
+                <div class="swiper-pagination bestsellers-swiper-pagination"></div>
+            </div>
+        </section>
+        <section class="novelty">
+            <div class="section-content">
+                <div class="section-inner-content">
+                    <h2>Новинки</h2>
+                    <a href="#" title="Дивитись Все">Дивитись Все</a>
+                    <div class="swiper swiper-section novelty-swiper-section">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <h4><a href="#" title="Debeus">Debeus</a></h4>
+                                <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Coнцeзaxиcний кpeм</a></h2>
+                                <span>з УФ-фільтpaми нoвoгo пoкoління SPF50+/PA+++</span>
+                                <div class="product-image">
+                                    <a href="#" title="" class="bestseller-badge">
+                                        <span>Новинка</span>
+                                    </a>
+                                    <a href="#" title="" class="discount-badge">
+                                        <span>-20%</span>
+                                    </a>
+                                    <a href="#" title="" class="add-to-favorite"></a>
+                                    <a href="#" title="" class="picture-container">
+                                        <picture class="section-picture">
+                                            <source
+                                                    media="(max-width: 767px)"
+                                                    type="image/webp"
+                                                    srcset="
+                                                       /img/novelty/1/novelty-1-376_1x.webp 1x,
+                                                       /img/novelty/1/novelty-1-376_2x.webp 2x,
+                                                       /img/novelty/1/novelty-1-376_3x.webp 3x,
+                                                       /img/novelty/1/novelty-1-376_4x.webp 4x
+                                                       ">
+                                            <source
+                                                    media="(min-width: 768px) and (max-width: 1024px)"
+                                                    type="image/webp"
+                                                    srcset="
+                                                       /img/product/1/1024/product-1x1024_1x.webp 1x,
+                                                       /img/product/1/1024/product-1x1024_2x.webp 2x,
+                                                       /img/product/1/1024/product-1x1024_3x.webp 3x,
+                                                       /img/product/1/1024/product-1x1024_4x.webp 4x
+                                                       ">
+                                            <source
+                                                    media="(min-width: 1025px)"
+                                                    type="image/webp"
+                                                    srcset="
+                                                       /img/novelty/1/novelty-1-1440_1x.webp 1x,
+                                                       /img/novelty/1/novelty-1-1440_2x.webp 2x,
+                                                       /img/novelty/1/novelty-1-1440_3x.webp 3x,
+                                                       /img/novelty/1/novelty-1-1440_4x.webp 4x
+                                                       ">
+                                            <img loading="lazy" src="/img/novelty/1/novelty-1-1440.jpg" alt="MDN" />
+                                        </picture>
+                                    </a>
+                                    <div class="picture-container__progress-bar"></div>
+                                </div>
+                                <div class="product-description">
+                                    <div class="product-propherties">
+                                        <div class="proptherties">
+                                            <span>30 мл</span>
+                                        </div>
+                                        <div class="price">
+                                            <span class="new-price">2 510 гpн</span>
+                                            <span class="old-price">1 650 грн</span>
+                                        </div>
+                                    </div>
+                                    <a href="#" title="Add To Cart" class="add-to-cart"></a>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <h4><a href="#" title="Debeus">Debeus</a></h4>
+                                <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Kpeм-cиpoвaткa під oчі</a></h2>
+                                <span>для змeншeння глибини змopщoк з peтинoлoм</span>
+                                <div class="product-image">
+                                    <a href="#" title="" class="bestseller-badge">
+                                        <span>Новинка</span>
+                                    </a>
+                                    <a href="#" title="" class="discount-badge">
+                                        <span>-20%</span>
+                                    </a>
+                                    <a href="#" title="" class="add-to-favorite"></a>
+                                    <a href="#" title="" class="picture-container">
+                                        <picture class="section-picture">
+                                            <source
+                                                    media="(max-width: 767px)"
+                                                    type="image/webp"
+                                                    srcset="
+                                                       /img/novelty/2/novelty-2-376_1x.webp 1x,
+                                                       /img/novelty/2/novelty-2-376_2x.webp 2x,
+                                                       /img/novelty/2/novelty-2-376_3x.webp 3x,
+                                                       /img/novelty/2/novelty-2-376_4x.webp 4x
+                                                       ">
+                                            <source
+                                                    media="(min-width: 768px) and (max-width: 1024px)"
+                                                    type="image/webp"
+                                                    srcset="
+                                                       /img/product/2/product-2x1024_1x.webp 1x,
+                                                       /img/product/2/product-2x1024_2x.webp 2x,
+                                                       /img/product/2/product-2x1024_3x.webp 3x,
+                                                       /img/product/2/product-2x1024_4x.webp 4x
+                                                       ">
+                                            <source
+                                                    media="(min-width: 1025px)"
+                                                    type="image/webp"
+                                                    srcset="
+                                                       /img/novelty/2/novelty-2-1440_1x.webp 1x,
+                                                       /img/novelty/2/novelty-2-1440_2x.webp 2x,
+                                                       /img/novelty/2/novelty-2-1440_3x.webp 3x,
+                                                       /img/novelty/2/novelty-2-1440_4x.webp 4x
+                                                       ">
+                                            <img loading="lazy" src="/img/novelty/2/novelty-2-1440.jpg" alt="MDN" />
+                                        </picture>
+                                    </a>
+                                    <div class="picture-container__progress-bar"></div>
+                                </div>
+                                <div class="product-description">
+                                    <div class="product-propherties">
+                                        <div class="proptherties">
+                                            <span>30 мл</span>
+                                        </div>
+                                        <div class="price">
+                                            <span class="new-price">2 510 гpн</span>
+                                            <span class="old-price">1 650 грн</span>
+                                        </div>
+                                    </div>
+                                    <a href="#" title="Add To Cart" class="add-to-cart"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-hero tablet desktop">
+                    <picture>
+                        <source
+                                media="(min-width: 768px) and (max-width: 1365px)"
+                                type="image/webp"
+                                srcset="
+                                                   /img/novelty/novelty-product-1_1x.webp 1x,
+                                                   /img/novelty/novelty-product-1_2x.webp 2x,
+                                                   /img/novelty/novelty-product-1_3x.webp 3x,
+                                                   /img/novelty/novelty-product-1_4x.webp 4x
+                                                   ">
+                        <source
+                                media="(min-width: 1366px)"
+                                type="image/webp"
+                                srcset="
+                                                   /img/novelty/novelty-hero-1440_1x.webp 1x,
+                                                   /img/novelty/novelty-hero-1440_2x.webp 2x,
+                                                   /img/novelty/novelty-hero-1440_3x.webp 3x,
+                                                   /img/novelty/novelty-hero-1440_4x.webp 4x
+                                                   ">
+                        <img src="/img/novelty/novelty-hero-1440.jpg" alt="Bestsellers Hero" />
+                    </picture>
+                </div>
+                <div class="section-pagination novelty-section-pagination">
+                    <div class="swiper-button-prev novelty-swiper-button-prev"></div>
+                    <div class="swiper-button-next novelty-swiper-button-next"></div>
+                </div>
+                <div class="swiper-pagination novelty-swiper-pagination"></div>
+            </div>
+        </section>
+        <section class="media">
+            <div class="section-content">
+                <h2>Ми в медіа</h2>
+                <div class="swiper swiper-section media-swiper-section">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="media-image">
+                                <h2>
+                                    <a href="#" title="Lofficiel">
+                                        <img src="/img/media/1/logo/light/lofficiel-logo.svg" alt="Lofficiel" />
+                                    </a>
+                                </h2>
+                                <div class="media-date">
+                                    <span>04.05.25</span>
+                                </div>
+                                <a href="#" title="">
+                                    <picture>
+                                        <source
+                                                media="(max-width: 376px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/1/media_card_1x.webp 1x,
+                                               /img/media/1/media_card_2x.webp 2x,
+                                               /img/media/1/media_card_3x.webp 3x,
+                                               /img/media/1/media_card_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1365px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/1/media-card-1x1024_1x.webp 1x,
+                                               /img/media/1/media-card-1x1024_2x.webp 2x,
+                                               /img/media/1/media-card-1x1024_3x.webp 3x,
+                                               /img/media/1/media-card-1x1024_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 1366px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/1/media-card-1-1440_1x.webp 1x,
+                                               /img/media/1/media-card-1-1440_2x.webp 2x,
+                                               /img/media/1/media-card-1-1440_3x.webp 3x,
+                                               /img/media/1/media-card-1-1440_4x.webp 4x
+                                               ">
+                                        <img loading="lazy" src="/img/media/1/media-card-1x1024.jpg" alt="MDN" />
+                                    </picture>
+                                </a>
+                                <div class="media-description">
+                                    <span>Від ювелірних прикрас до б’юті-засобів: де шукати знижки на чорну п’ятницю</span>
+                                    <a href="#" title="Go To Media" class="go-to-media"></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="media-image">
+                                <h2>
+                                    <a href="#" title="Lofficiel">
+                                        <img src="/img/media/1/logo/light/lofficiel-logo.svg" alt="Lofficiel" />
+                                    </a>
+                                </h2>
+                                <div class="media-date">
+                                    <span>04.05.25</span>
+                                </div>
+                                <a href="#" title="">
+                                    <picture>
+                                        <source
+                                                media="(max-width: 376px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/2/image_116_1x.webp 1x,
+                                               /img/media/2/image_116_2x.webp 2x,
+                                               /img/media/2/image_116_3x.webp 3x,
+                                               /img/media/2/image_116_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1365px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/2/media-card-2x1024_1x.webp 1x,
+                                               /img/media/2/media-card-2x1024_2x.webp 2x,
+                                               /img/media/2/media-card-2x1024_3x.webp 3x,
+                                               /img/media/2/media-card-2x1024_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 1366px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/2/media-card-2-1440_1x.webp 1x,
+                                               /img/media/2/media-card-2-1440_2x.webp 2x,
+                                               /img/media/2/media-card-2-1440_3x.webp 3x,
+                                               /img/media/2/media-card-2-1440_4x.webp 4x
+                                               ">
+                                        <img loading="lazy" src="/img/media/2/media-card-2x1024.jpg" alt="MDN" />
+                                    </picture>
+                                </a>
+                                <div class="media-description">
+                                    <span>Від ювелірних прикрас до б’юті-засобів: де шукати знижки на чорну п’ятницю</span>
+                                    <a href="#" title="Go To Media" class="go-to-media"></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="media-image">
+                                <h2>
+                                    <a href="#" title="Lofficiel">
+                                        <img src="/img/media/1/logo/light/lofficiel-logo.svg" alt="Lofficiel" />
+                                    </a>
+                                </h2>
+                                <div class="media-date">
+                                    <span>04.05.25</span>
+                                </div>
+                                <a href="#" title="">
+                                    <picture>
+                                        <source
+                                                media="(max-width: 376px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/1/media_card_1x.webp 1x,
+                                               /img/media/1/media_card_2x.webp 2x,
+                                               /img/media/1/media_card_3x.webp 3x,
+                                               /img/media/1/media_card_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1365px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/1/media-card-1x1024_1x.webp 1x,
+                                               /img/media/1/media-card-1x1024_2x.webp 2x,
+                                               /img/media/1/media-card-1x1024_3x.webp 3x,
+                                               /img/media/1/media-card-1x1024_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 1366px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/1/media-card-1-1440_1x.webp 1x,
+                                               /img/media/1/media-card-1-1440_2x.webp 2x,
+                                               /img/media/1/media-card-1-1440_3x.webp 3x,
+                                               /img/media/1/media-card-1-1440_4x.webp 4x
+                                               ">
+                                        <img loading="lazy" src="/img/media/1/media-card-1x1024.jpg" alt="MDN" />
+                                    </picture>
+                                </a>
+                                <div class="media-description">
+                                    <span>Від ювелірних прикрас до б’юті-засобів: де шукати знижки на чорну п’ятницю</span>
+                                    <a href="#" title="Go To Media" class="go-to-media"></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="media-image">
+                                <h2>
+                                    <a href="#" title="Lofficiel">
+                                        <img src="/img/media/1/logo/light/lofficiel-logo.svg" alt="Lofficiel" />
+                                    </a>
+                                </h2>
+                                <div class="media-date">
+                                    <span>04.05.25</span>
+                                </div>
+                                <a href="#" title="">
+                                    <picture>
+                                        <source
+                                                media="(max-width: 376px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/2/image_116_1x.webp 1x,
+                                               /img/media/2/image_116_2x.webp 2x,
+                                               /img/media/2/image_116_3x.webp 3x,
+                                               /img/media/2/image_116_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1365px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/2/media-card-2x1024_1x.webp 1x,
+                                               /img/media/2/media-card-2x1024_2x.webp 2x,
+                                               /img/media/2/media-card-2x1024_3x.webp 3x,
+                                               /img/media/2/media-card-2x1024_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 1366px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/2/media-card-2-1440_1x.webp 1x,
+                                               /img/media/2/media-card-2-1440_2x.webp 2x,
+                                               /img/media/2/media-card-2-1440_3x.webp 3x,
+                                               /img/media/2/media-card-2-1440_4x.webp 4x
+                                               ">
+                                        <img loading="lazy" src="/img/media/2/media-card-2x1024.jpg" alt="MDN" />
+                                    </picture>
+                                </a>
+                                <div class="media-description">
+                                    <span>Від ювелірних прикрас до б’юті-засобів: де шукати знижки на чорну п’ятницю</span>
+                                    <a href="#" title="Go To Media" class="go-to-media"></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="media-image">
+                                <h2>
+                                    <a href="#" title="Lofficiel">
+                                        <img src="/img/media/1/logo/light/lofficiel-logo.svg" alt="Lofficiel" />
+                                    </a>
+                                </h2>
+                                <div class="media-date">
+                                    <span>04.05.25</span>
+                                </div>
+                                <a href="#" title="">
+                                    <picture>
+                                        <source
+                                                media="(max-width: 376px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/1/media_card_1x.webp 1x,
+                                               /img/media/1/media_card_2x.webp 2x,
+                                               /img/media/1/media_card_3x.webp 3x,
+                                               /img/media/1/media_card_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1365px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/1/media-card-1x1024_1x.webp 1x,
+                                               /img/media/1/media-card-1x1024_2x.webp 2x,
+                                               /img/media/1/media-card-1x1024_3x.webp 3x,
+                                               /img/media/1/media-card-1x1024_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 1366px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/1/media-card-1-1440_1x.webp 1x,
+                                               /img/media/1/media-card-1-1440_2x.webp 2x,
+                                               /img/media/1/media-card-1-1440_3x.webp 3x,
+                                               /img/media/1/media-card-1-1440_4x.webp 4x
+                                               ">
+                                        <img loading="lazy" src="/img/media/1/media-card-1x1024.jpg" alt="MDN" />
+                                    </picture>
+                                </a>
+                                <div class="media-description">
+                                    <span>Від ювелірних прикрас до б’юті-засобів: де шукати знижки на чорну п’ятницю</span>
+                                    <a href="#" title="Go To Media" class="go-to-media"></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="media-image">
+                                <h2>
+                                    <a href="#" title="Lofficiel">
+                                        <img src="/img/media/1/logo/light/lofficiel-logo.svg" alt="Lofficiel" />
+                                    </a>
+                                </h2>
+                                <div class="media-date">
+                                    <span>04.05.25</span>
+                                </div>
+                                <a href="#" title="">
+                                    <picture>
+                                        <source
+                                                media="(max-width: 376px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/2/image_116_1x.webp 1x,
+                                               /img/media/2/image_116_2x.webp 2x,
+                                               /img/media/2/image_116_3x.webp 3x,
+                                               /img/media/2/image_116_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1365px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/2/media-card-2x1024_1x.webp 1x,
+                                               /img/media/2/media-card-2x1024_2x.webp 2x,
+                                               /img/media/2/media-card-2x1024_3x.webp 3x,
+                                               /img/media/2/media-card-2x1024_4x.webp 4x
+                                               ">
+                                        <source
+                                                media="(min-width: 1366px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/media/2/media-card-2-1440_1x.webp 1x,
+                                               /img/media/2/media-card-2-1440_2x.webp 2x,
+                                               /img/media/2/media-card-2-1440_3x.webp 3x,
+                                               /img/media/2/media-card-2-1440_4x.webp 4x
+                                               ">
+                                        <img loading="lazy" src="/img/media/2/media-card-2x1024.jpg" alt="MDN" />
+                                    </picture>
+                                </a>
+                                <div class="media-description">
+                                    <span>Від ювелірних прикрас до б’юті-засобів: де шукати знижки на чорну п’ятницю</span>
+                                    <a href="#" title="Go To Media" class="go-to-media"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-pagination media-section-pagination">
+                    <div class="swiper-button-prev media-swiper-button-prev"></div>
+                    <div class="swiper-button-next media-swiper-button-next"></div>
+                </div>
+                <div class="swiper-pagination  media-swiper-pagination"></div>
+            </div>
+        </section>
+        <section class="partners-logos">
+            <div class="section-content">
+                <div class="swiper swiper-running-line swiper-running-line__from-right-to-left">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper swiper-running-line swiper-running-line__from-left-to-right">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/1/logo/dark/lofficiel-logo.svg" alt="Lofficiel" />
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="/img/media/2/logo/dark/september-logo.svg" alt="September" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="influencers-trust">
+            <div class="section-content">
+                <h2>Інфлюєнсери, які нам довіряють</h2>
+                <div class="swiper swiper-section influencers-trust-swiper-section">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="influencer-card">
+                                <div class="user-propherties">
+                                    <div class="user-avatar">
+                                        <img src="/img/influenser/1/avatar/ira-vahitova.png" alt="Ira Vahitova" />
+                                    </div>
+                                    <div class="user-names">
+                                        <div class="user-name">Іра Вахітова</div>
+                                        <div class="user-nickname">@iravakhitova</div>
+                                    </div>
+                                </div>
+                                <div class="picture-container">
+                                    <picture class="section-picture">
+                                        <source
+                                                media="(max-width: 375px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/1/image/ira-vahitova-376_1x.webp 1x,
+                                               /img/influenser/1/image/ira-vahitova-376_2x.webp 2x,
+                                               /img/influenser/1/image/ira-vahitova-376_3x.webp 3x,
+                                               /img/influenser/1/image/ira-vahitova-376_4x.webp 4x
+                                           ">
+                                        <source
+                                                media="(min-width: 376px) and (max-width: 1024px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/1/image/ira-vahitova-1024_1x.webp 1x,
+                                               /img/influenser/1/image/ira-vahitova-1024_2x.webp 2x,
+                                               /img/influenser/1/image/ira-vahitova-1024_3x.webp 3x,
+                                               /img/influenser/1/image/ira-vahitova-1024_4x.webp 4x
+                                           ">
+                                        <source
+                                                media="(min-width: 1024px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/1/image/ira-vahitova-1440_1x.webp 1x,
+                                               /img/influenser/1/image/ira-vahitova-1440_2x.webp 2x,
+                                               /img/influenser/1/image/ira-vahitova-1440_3x.webp 3x,
+                                               /img/influenser/1/image/ira-vahitova-1440_4x.webp 4x
+                                           ">
+                                        <img src="/img/influenser/1/image/ira-vahitova-1440.jpg" alt="MDN" />
+                                    </picture>
+                                </div>
+                                <div class="picture-container__progress-bar"></div>
+                                <a href="#" title="" class="play-outline" id="button-for-video-1">
+                                    <img src="/img/icons/lsicon_play-outline.svg" alt="Play Outline" />
+                                </a>
+                                <div class="influencer-product">
+                                    <div class="influencer-product-image">
+                                        <img src="/img/influenser/1/product/lifting-serum.png" alt="Lifting Serum" />
+                                    </div>
+                                    <div class="influencer-product-text">
+                                        <div class="influencer-product-name">Ліфтинг-cиpoвaткa</div>
+                                        <div class="influencer-product-brand">Dr.Hedison</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="influencer-card">
+                                <div class="user-propherties">
+                                    <div class="user-avatar">
+                                        <img src="/img/influenser/2/avatar/sonya-davidovska.png" alt="Sonya Davidovska" />
+                                    </div>
+                                    <div class="user-names">
+                                        <div class="user-name">Соня Давидовська</div>
+                                        <div class="user-nickname">@sonya.davidovska</div>
+                                    </div>
+                                </div>
+                                <div class="picture-container">
+                                    <picture class="section-picture">
+                                        <source
+                                                media="(max-width: 375px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/2/image/sonya-davidovska-376_1x.webp 1x,
+                                               /img/influenser/2/image/sonya-davidovska-376_2x.webp 2x,
+                                               /img/influenser/2/image/sonya-davidovska-376_3x.webp 3x,
+                                               /img/influenser/2/image/sonya-davidovska-376_4x.webp 4x
+                                           ">
+                                        <source
+                                                media="(min-width: 376px) and (max-width: 1024px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/2/image/sonya-davidovska-1024_1x.webp 1x,
+                                               /img/influenser/2/image/sonya-davidovska-1024_2x.webp 2x,
+                                               /img/influenser/2/image/sonya-davidovska-1024_3x.webp 3x,
+                                               /img/influenser/2/image/sonya-davidovska-1024_4x.webp 4x
+                                           ">
+                                        <source
+                                                media="(min-width: 1024px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/2/image/sonya-davidovska-1440_1x.webp 1x,
+                                               /img/influenser/2/image/sonya-davidovska-1440_2x.webp 2x,
+                                               /img/influenser/2/image/sonya-davidovska-1440_3x.webp 3x,
+                                               /img/influenser/2/image/sonya-davidovska-1440_4x.webp 4x
+                                           ">
+                                        <img src="/img/influenser/2/image/sonya-davidovska-1440.jpg" alt="MDN" />
+                                    </picture>
+                                </div>
+                                <div class="picture-container__progress-bar"></div>
+                                <a href="#" title="" class="play-outline" id="button-for-video-2">
+                                    <img src="/img/icons/lsicon_play-outline.svg" alt="Play Outline" />
+                                </a>
+                                <div class="influencer-product">
+                                    <div class="influencer-product-image">
+                                        <img src="/img/influenser/2/product/cushion-miracle.png" alt="Cushion Miracle" />
+                                    </div>
+                                    <div class="influencer-product-text">
+                                        <div class="influencer-product-name">Кушон Miracle</div>
+                                        <div class="influencer-product-brand">Dr.Hedison</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="influencer-card">
+                                <div class="user-propherties">
+                                    <div class="user-avatar">
+                                        <img src="/img/influenser/1/avatar/ira-vahitova.png" alt="Ira Vahitova" />
+                                    </div>
+                                    <div class="user-names">
+                                        <div class="user-name">Іра Вахітова</div>
+                                        <div class="user-nickname">@iravakhitova</div>
+                                    </div>
+                                </div>
+                                <div class="picture-container">
+                                    <picture class="section-picture">
+                                        <source
+                                                media="(max-width: 375px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/1/image/ira-vahitova-376_1x.webp 1x,
+                                               /img/influenser/1/image/ira-vahitova-376_2x.webp 2x,
+                                               /img/influenser/1/image/ira-vahitova-376_3x.webp 3x,
+                                               /img/influenser/1/image/ira-vahitova-376_4x.webp 4x
+                                           ">
+                                        <source
+                                                media="(min-width: 376px) and (max-width: 1024px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/1/image/ira-vahitova-1024_1x.webp 1x,
+                                               /img/influenser/1/image/ira-vahitova-1024_2x.webp 2x,
+                                               /img/influenser/1/image/ira-vahitova-1024_3x.webp 3x,
+                                               /img/influenser/1/image/ira-vahitova-1024_4x.webp 4x
+                                           ">
+                                        <source
+                                                media="(min-width: 1024px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/1/image/ira-vahitova-1440_1x.webp 1x,
+                                               /img/influenser/1/image/ira-vahitova-1440_2x.webp 2x,
+                                               /img/influenser/1/image/ira-vahitova-1440_3x.webp 3x,
+                                               /img/influenser/1/image/ira-vahitova-1440_4x.webp 4x
+                                           ">
+                                        <img src="/img/influenser/1/image/ira-vahitova-1440.jpg" alt="MDN" />
+                                    </picture>
+                                </div>
+                                <div class="picture-container__progress-bar"></div>
+                                <a href="#" title="" class="play-outline" id="button-for-video-3">
+                                    <img src="/img/icons/lsicon_play-outline.svg" alt="Play Outline" />
+                                </a>
+                                <div class="influencer-product">
+                                    <div class="influencer-product-image">
+                                        <img src="/img/influenser/1/product/lifting-serum.png" alt="Lifting Serum" />
+                                    </div>
+                                    <div class="influencer-product-text">
+                                        <div class="influencer-product-name">Ліфтинг-cиpoвaткa</div>
+                                        <div class="influencer-product-brand">Dr.Hedison</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="influencer-card">
+                                <div class="user-propherties">
+                                    <div class="user-avatar">
+                                        <img src="/img/influenser/2/avatar/sonya-davidovska.png" alt="Sonya Davidovska" />
+                                    </div>
+                                    <div class="user-names">
+                                        <div class="user-name">Соня Давидовська</div>
+                                        <div class="user-nickname">@sonya.davidovska</div>
+                                    </div>
+                                </div>
+                                <div class="picture-container">
+                                    <picture class="section-picture">
+                                        <source
+                                                media="(max-width: 375px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/2/image/sonya-davidovska-376_1x.webp 1x,
+                                               /img/influenser/2/image/sonya-davidovska-376_2x.webp 2x,
+                                               /img/influenser/2/image/sonya-davidovska-376_3x.webp 3x,
+                                               /img/influenser/2/image/sonya-davidovska-376_4x.webp 4x
+                                           ">
+                                        <source
+                                                media="(min-width: 376px) and (max-width: 1024px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/2/image/sonya-davidovska-1024_1x.webp 1x,
+                                               /img/influenser/2/image/sonya-davidovska-1024_2x.webp 2x,
+                                               /img/influenser/2/image/sonya-davidovska-1024_3x.webp 3x,
+                                               /img/influenser/2/image/sonya-davidovska-1024_4x.webp 4x
+                                           ">
+                                        <source
+                                                media="(min-width: 1024px)"
+                                                type="image/webp"
+                                                srcset="
+                                               /img/influenser/2/image/sonya-davidovska-1440_1x.webp 1x,
+                                               /img/influenser/2/image/sonya-davidovska-1440_2x.webp 2x,
+                                               /img/influenser/2/image/sonya-davidovska-1440_3x.webp 3x,
+                                               /img/influenser/2/image/sonya-davidovska-1440_4x.webp 4x
+                                           ">
+                                        <img src="/img/influenser/2/image/sonya-davidovska-1440.jpg" alt="MDN" />
+                                    </picture>
+                                </div>
+                                <div class="picture-container__progress-bar"></div>
+                                <a href="#" title="" class="play-outline" id="button-for-video-4">
+                                    <img src="/img/icons/lsicon_play-outline.svg" alt="Play Outline" />
+                                </a>
+                                <div class="influencer-product">
+                                    <div class="influencer-product-image">
+                                        <img src="/img/influenser/2/product/cushion-miracle.png" alt="Cushion Miracle" />
+                                    </div>
+                                    <div class="influencer-product-text">
+                                        <div class="influencer-product-name">Кушон Miracle</div>
+                                        <div class="influencer-product-brand">Dr.Hedison</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-pagination influencers-trust-section-pagination">
+                    <div class="swiper-button-prev influencers-trust-swiper-button-prev"></div>
+                    <div class="swiper-button-next influencers-trust-swiper-button-next"></div>
+                </div>
+                <div class="swiper-pagination influencers-trust-swiper-pagination"></div>
+                <div id="myModal" class="modal">
+                    <!-- Modal content -->
+                    <div id="modalContent" class="modal-content">
+                        <div class="video-wrapper">
+                            <span class="video-modal-close">&times;</span>
+                            <!--                                <video id="video1" width="343" preload="metadata" poster="/img/influenser/1/image/frame_1484583520_1x.webp" muted playsinline="" loop="loop" class="swiper-lazy">-->
+                            <!--                                    <source src="/video/1/ira-vahitova.mp4" type="video/mp4">-->
+                            <!--                                </video>-->
+                            <video id="video1" preload="metadata" poster="/img/influenser/1/image/frame_1484583520_1x.webp" muted playsinline="" loop="loop" class="swiper-lazy">
+                                <source src="/video/1/ira-vahitova.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <script>
+                // Get the modal
+                var modal = document.getElementById("myModal");
+                var modalContent = document.getElementById("modalContent");
+                // Get the <span> element that closes the modal
+                var span = document.getElementsByClassName("video-modal-close")[0];
+
+                // Close Modal Handler
+                var closeModal = function(e) {
+                    modal.style.display = "none";
+                    document.getElementById('video1').pause();
+                    span.removeEventListener('click', closeModal);
+                }
+                // Video Play Handler
+                var videoPlayHandler = function(e){
+                    e.preventDefault();
+                    modal.style.display = "block";
+                    document.getElementById('video1').play();
+                    span.addEventListener('click', closeModal, false);
+                }
+                // Add event listeners
+                document.getElementById('button-for-video-1').addEventListener('click', videoPlayHandler, false);
+
+                // When the user clicks anywhere outside of the modal, close it
+                window.onclick = function(event) {
+                    if (event.target == modalContent) {
+                        modal.style.display = "none";
+                    }
+                }
+            </script>
+        </section>
+        <section class="popular-categories">
+            <div class="section-content">
+                <h2>Популярні категорії</h2>
+                <div class="section-content-container">
+                    <nav class="popular-categories-menu">
+                        <ul>
+                            <li><a href="#" title="">ДЛЯ ТІЛА</a></li>
+                            <li><a href="#" title="">МАКІЯЖ</a></li>
+                            <li><a href="#" title="">ВОЛОССЯ</a></li>
+                            <li><a href="#" title="">ОБЛИЧЧЯ</a></li>
+                        </ul>
+                    </nav>
+                    <picture>
+                        <source
+                                media="(max-width: 768px)"
+                                type="image/webp"
+                                srcset="
+                                       /img/categories/popular-categories-376_1x.webp 1x,
+                                       /img/categories/popular-categories-376_2x.webp 2x,
+                                       /img/categories/popular-categories-376_3x.webp 3x,
+                                       /img/categories/popular-categories-376_4x.webp 4x
+                                       ">
+                        <source
+                                media="(min-width: 769px) and (max-width: 1365px)"
+                                type="image/webp"
+                                srcset="
+                                       /img/categories/popular-categories-1024_1x.webp 1x,
+                                       /img/categories/popular-categories-1024_2x.webp 2x,
+                                       /img/categories/popular-categories-1024_3x.webp 3x,
+                                       /img/categories/popular-categories-1024_4x.webp 4x
+                                       ">
+                        <source
+                                media="(min-width: 1366px)"
+                                type="image/webp"
+                                srcset="
+                                       /img/categories/popular-categories-1440_1x.webp 1x,
+                                       /img/categories/popular-categories-1440_2x.webp 2x,
+                                       /img/categories/popular-categories-1440_3x.webp 3x,
+                                       /img/categories/popular-categories-1440_4x.webp 4x
+                                       ">
+                        <img src="/img/categories/popular-categories-1440.jpg" alt="Popular Categories" />
+                    </picture>
+                </div>
+            </div>
+        </section>
+        <section class="popular-articles">
+            <div class="section-content">
+                <h2>Популярні статті</h2>
+                <a href="#" title="Дивитись Все">Дивитись Все</a>
+                <div class="swiper swiper-section popular-articles-swiper-section">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <article class="article-card">
+                                <div class="article-content">
+                                    <div class="data-and-author">
+                                        <span class="date">21.07.2024</span>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<span class="author">Автор: Янa Bунш</span>
+                                    </div>
+                                    <div class="title-and-description">
+                                        <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Дієві поради та добірка засобів для попередження старіння шкіри.</a></h2>
+                                        <div class="article-description">Дієві поради та добірка засобів для попередження старіння шкіри.</div>
+                                    </div>
+                                </div>
+                                <div class="article-image">
+                                    <picture>
+                                        <source
+                                                media="(max-width: 767px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/1/article-1-376_1x.webp 1x,
+                                       /img/articles/1/article-1-376_2x.webp 2x,
+                                       /img/articles/1/article-1-376_3x.webp 3x,
+                                       /img/articles/1/article-1-376_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1365px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/1/article-1-1024_1x.webp 1x,
+                                       /img/articles/1/article-1-1024_2x.webp 2x,
+                                       /img/articles/1/article-1-1024_3x.webp 3x,
+                                       /img/articles/1/article-1-1024_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 1366px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/1/article-1-1440_1x.webp 1x,
+                                       /img/articles/1/article-1-1440_2x.webp 2x,
+                                       /img/articles/1/article-1-1440_3x.webp 3x,
+                                       /img/articles/1/article-1-1440_4x.webp 4x
+                                       ">
+                                        <img src="/img/articles/1/article-1-1440.jpg" alt="Popular Categories" />
+                                    </picture>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article>
+                                <div class="article-image">
+                                    <picture>
+                                        <source
+                                                media="(max-width: 767px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/2/article-2-376_1x.webp 1x,
+                                       /img/articles/2/article-2-376_2x.webp 2x,
+                                       /img/articles/2/article-2-376_3x.webp 3x,
+                                       /img/articles/2/article-2-376_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1365px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/2/article-2-1024_1x.webp 1x,
+                                       /img/articles/2/article-2-1024_2x.webp 2x,
+                                       /img/articles/2/article-2-1024_3x.webp 3x,
+                                       /img/articles/2/article-2-1024_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 1366px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/2/article-2-1440_1x.webp 1x,
+                                       /img/articles/2/article-2-1440_2x.webp 2x,
+                                       /img/articles/2/article-2-1440_3x.webp 3x,
+                                       /img/articles/2/article-2-1440_4x.webp 4x
+                                       ">
+                                        <img src="/img/articles/2/article-2-1440.jpg" alt="Popular Categories" />
+                                    </picture>
+                                </div>
+                                <div class="article-content">
+                                    <div class="title-and-description">
+                                        <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Eмульcія і кpeм: в чoму відміннocті і щo вибpaти?</a></h2>
+                                        <div class="article-description">Дієві поради та добірка засобів для попередження старіння шкіри.</div>
+                                    </div>
+                                    <div class="data-and-author">
+                                        <span class="date">21.07.2024</span>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<span class="author">Автор: Янa Bунш</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article>
+                                <div class="article-image">
+                                    <picture>
+                                        <source
+                                                media="(max-width: 767px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/3/article-3-376_1x.webp 1x,
+                                       /img/articles/3/article-3-376_2x.webp 2x,
+                                       /img/articles/3/article-3-376_3x.webp 3x,
+                                       /img/articles/3/article-3-376_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1365px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/3/article-3-1024_1x.webp 1x,
+                                       /img/articles/3/article-3-1024_2x.webp 2x,
+                                       /img/articles/3/article-3-1024_3x.webp 3x,
+                                       /img/articles/3/article-3-1024_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 1366px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/3/article-3-1440_1x.webp 1x,
+                                       /img/articles/3/article-3-1440_2x.webp 2x,
+                                       /img/articles/3/article-3-1440_3x.webp 3x,
+                                       /img/articles/3/article-3-1440_4x.webp 4x
+                                       ">
+                                        <img src="/img/articles/3/article-3-1440.jpg" alt="Popular Categories" />
+                                    </picture>
+                                </div>
+                                <div class="article-content">
+                                    <div class="title-and-description">
+                                        <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Eмульcія і кpeм: в чoму відміннocті і щo вибpaти?</a></h2>
+                                        <div class="article-description">Дієві поради та добірка засобів для попередження старіння шкіри.</div>
+                                    </div>
+                                    <div class="data-and-author">
+                                        <span class="date">21.07.2024</span>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<span class="author">Автор: Янa Bунш</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="article-card">
+                                <div class="article-content">
+                                    <div class="data-and-author">
+                                        <span class="date">21.07.2024</span>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<span class="author">Автор: Янa Bунш</span>
+                                    </div>
+                                    <div class="title-and-description">
+                                        <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Дієві поради та добірка засобів для попередження старіння шкіри.</a></h2>
+                                        <div class="article-description">Дієві поради та добірка засобів для попередження старіння шкіри.</div>
+                                    </div>
+                                </div>
+                                <div class="article-image">
+                                    <picture>
+                                        <source
+                                                media="(max-width: 767px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/1/article-1-376_1x.webp 1x,
+                                       /img/articles/1/article-1-376_2x.webp 2x,
+                                       /img/articles/1/article-1-376_3x.webp 3x,
+                                       /img/articles/1/article-1-376_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1365px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/1/article-1-1024_1x.webp 1x,
+                                       /img/articles/1/article-1-1024_2x.webp 2x,
+                                       /img/articles/1/article-1-1024_3x.webp 3x,
+                                       /img/articles/1/article-1-1024_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 1366px)"
+                                                type="image/webp"
+                                                srcset="
+                                       /img/articles/1/article-1-1440_1x.webp 1x,
+                                       /img/articles/1/article-1-1440_2x.webp 2x,
+                                       /img/articles/1/article-1-1440_3x.webp 3x,
+                                       /img/articles/1/article-1-1440_4x.webp 4x
+                                       ">
+                                        <img src="/img/articles/1/article-1-1440.jpg" alt="Popular Categories" />
+                                    </picture>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-pagination popular-articles-section-pagination">
+                    <div class="swiper-button-prev popular-articles-swiper-button-prev"></div>
+                    <div class="swiper-button-next popular-articles-swiper-button-next"></div>
+                </div>
+                <div class="swiper-pagination popular-articles-swiper-pagination"></div>
+            </div>
+        </section>
+        <section class="consultation-cosmetologist">
+            <div class="section-content">
+                <div class="consultation-cosmetologist-header">
+                    <h2>Консультація косметолога</h2>
+                    <div class="social-links">
+                        <a href="#" title="" class="social-telegram"></a>
+                        <a href="#" title="" class="social-instagram"></a>
+                        <a href="#" title="" class="social-facebook"></a>
+                        <a href="#" title="" class="social-zoom"></a>
+                    </div>
+                </div>
+                <div class="steps">
+                    <div class="steps-wrapper">
+                        <ol>
+                            <li>
+                                <h3>Краса з експертом</h3>
+                                <p>Вибирайте догляд разом із профі — косметолог допоможе знайти засоби, що справді працюють для вашої шкіри.</p>
+                            </li>
+                            <li>
+                                <h3>Безкоштовно</h3>
+                                <p>Отримайте професійну консультацію косметолога без жодних додаткових витрат — просто під час вибору товарів.</p>
+                            </li>
+                            <li>
+                                <h3>Сервіс, гідний вашої шкіри</h3>
+                                <p>Професійні рекомендації, індивідуальний підхід і турбота про вас — усе, щоб ваш вибір був не просто вдалим, а дійсно ефективним.</p>
+                            </li>
+                        </ol>
+                    </div>
+                    <button type="button" name="Записатись на консультацію"><span>Записатись на консультацію</span></button>
+                </div>
+                <div class="section-image">
+                    <picture>
+                        <source
+                                media="(max-width: 767px)"
+                                type="image/webp"
+                                srcset="
+                                           /img/cosmetologist/consultation-cosmetologist-376_1x.webp 1x,
+                                           /img/cosmetologist/consultation-cosmetologist-376_2x.webp 2x,
+                                           /img/cosmetologist/consultation-cosmetologist-376_3x.webp 3x,
+                                           /img/cosmetologist/consultation-cosmetologist-376_4x.webp 4x
+                                           ">
+                        <source
+                                media="(min-width: 768px) and (max-width: 1024px)"
+                                type="image/webp"
+                                srcset="
+                                           /img/cosmetologist/consultation-cosmetologist-1024_1x.webp 1x,
+                                           /img/cosmetologist/consultation-cosmetologist-1024_2x.webp 2x,
+                                           /img/cosmetologist/consultation-cosmetologist-1024_3x.webp 3x,
+                                           /img/cosmetologist/consultation-cosmetologist-1024_4x.webp 4x
+                                           ">
+                        <source
+                                media="(min-width: 1025px)"
+                                type="image/webp"
+                                srcset="
+                                           /img/cosmetologist/consultation-cosmetologist-1440_1x.webp 1x,
+                                           /img/cosmetologist/consultation-cosmetologist-1440_2x.webp 2x,
+                                           /img/cosmetologist/consultation-cosmetologist-1440_3x.webp 3x,
+                                           /img/cosmetologist/consultation-cosmetologist-1440_4x.webp 4x
+                                           ">
+                        <img loading="lazy" src="/img/cosmetologist/consultation-cosmetologist-1440.png" alt="Popular Categories" />
+                    </picture>
+                </div>
+            </div>
+        </section>
+        <section class="choosing-beautician">
+            <div class="section-content">
+                <div class="section-content-title">
+                    <h2>Вибір косметолога</h2>
+                    <a href="#" title="перейти до каталогу">перейти до каталогу</a>
+                </div>
+                <div class="swiper swiper-section choosing-beautician-swiper-section">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <h4><a href="#" title="Debeus">Debeus</a></h4>
+                            <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Aнтивікoвa cиpoвaткa</a></h2>
+                            <span>для глибoкoї peвітaлізaції зі cпікулoю тa цeліcoмaми</span>
+                            <div class="product-image">
+                                <a href="#" title="" class="bestseller-badge">
+                                    <span>Косметолог рекомендує</span>
+                                </a>
+                                <!-- <a href="#" title="" class="discount-badge"><span>-20%</span></a>-->
+                                <a href="#" title="" class="add-to-favorite"></a>
+                                <a href="#" title="" class="picture-container">
+                                    <picture class="section-picture">
+                                        <source
+                                                media="(max-width: 767px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/1/choosing-beautician-376_1x.webp 1x,
+                                           /img/beautician/1/choosing-beautician-376_2x.webp 2x,
+                                           /img/beautician/1/choosing-beautician-376_3x.webp 3x,
+                                           /img/beautician/1/choosing-beautician-376_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1024px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/1/choosing-beautician-1024_1x.webp 1x,
+                                           /img/beautician/1/choosing-beautician-1024_2x.webp 2x,
+                                           /img/beautician/1/choosing-beautician-1024_3x.webp 3x,
+                                           /img/beautician/1/choosing-beautician-1024_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 1025px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/1/choosing-beautician-1440_1x.webp 1x,
+                                           /img/beautician/1/choosing-beautician-1440_2x.webp 2x,
+                                           /img/beautician/1/choosing-beautician-1440_3x.webp 3x,
+                                           /img/beautician/1/choosing-beautician-1440_4x.webp 4x
+                                       ">
+                                        <img loading="lazy" data-src="/img/beautician/1/choosing-beautician-1440.jpg" alt="MDN" />
+                                    </picture>
+                                </a>
+                                <div class="picture-container__progress-bar"></div>
+                            </div>
+                            <div class="product-description">
+                                <div class="product-propherties">
+                                    <div class="proptherties">
+                                        <span>30 мл</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="new-price">2 510 гpн</span>
+                                    </div>
+                                </div>
+                                <a href="#" title="Add To Cart" class="add-to-cart"></a>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <h4><a href="#" title="Debeus">Debeus</a></h4>
+                            <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Aнтивікoвa cиpoвaткa</a></h2>
+                            <span>для глибoкoї peвітaлізaції зі cпікулoю тa цeліcoмaми</span>
+                            <div class="product-image">
+                                <a href="#" title="" class="bestseller-badge">
+                                    <span>Косметолог рекомендує</span>
+                                </a>
+                                <!-- <a href="#" title="" class="discount-badge"><span>-20%</span></a>-->
+                                <a href="#" title="" class="add-to-favorite"></a>
+                                <a href="#" title="" class="picture-container">
+                                    <picture class="section-picture">
+                                        <source
+                                                media="(max-width: 767px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/2/choosing-beautician-376_1x.webp 1x,
+                                           /img/beautician/2/choosing-beautician-376_2x.webp 2x,
+                                           /img/beautician/2/choosing-beautician-376_3x.webp 3x,
+                                           /img/beautician/2/choosing-beautician-376_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1024px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/2/choosing-beautician-1024_1x.webp 1x,
+                                           /img/beautician/2/choosing-beautician-1024_2x.webp 2x,
+                                           /img/beautician/2/choosing-beautician-1024_3x.webp 3x,
+                                           /img/beautician/2/choosing-beautician-1024_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 1025px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/2/choosing-beautician-1440_1x.webp 1x,
+                                           /img/beautician/2/choosing-beautician-1440_2x.webp 2x,
+                                           /img/beautician/2/choosing-beautician-1440_3x.webp 3x,
+                                           /img/beautician/2/choosing-beautician-1440_4x.webp 4x
+                                       ">
+                                        <img loading="lazy" data-src="/img/beautician/2/choosing-beautician-1440.jpg" alt="MDN" />
+                                    </picture>
+                                </a>
+                                <div class="picture-container__progress-bar"></div>
+                            </div>
+                            <div class="product-description">
+                                <div class="product-propherties">
+                                    <div class="proptherties">
+                                        <span>30 мл</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="new-price">2 510 гpн</span>
+                                    </div>
+                                </div>
+                                <a href="#" title="Add To Cart" class="add-to-cart"></a>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <h4><a href="#" title="Debeus">Debeus</a></h4>
+                            <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Aнтивікoвa cиpoвaткa</a></h2>
+                            <span>для глибoкoї peвітaлізaції зі cпікулoю тa цeліcoмaми</span>
+                            <div class="product-image">
+                                <a href="#" title="" class="bestseller-badge">
+                                    <span>Косметолог рекомендує</span>
+                                </a>
+                                <!-- <a href="#" title="" class="discount-badge"><span>-20%</span></a>-->
+                                <a href="#" title="" class="add-to-favorite"></a>
+                                <a href="#" title="" class="picture-container">
+                                    <picture class="section-picture">
+                                        <source
+                                                media="(max-width: 767px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/1/choosing-beautician-376_1x.webp 1x,
+                                           /img/beautician/1/choosing-beautician-376_2x.webp 2x,
+                                           /img/beautician/1/choosing-beautician-376_3x.webp 3x,
+                                           /img/beautician/1/choosing-beautician-376_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1024px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/1/choosing-beautician-1024_1x.webp 1x,
+                                           /img/beautician/1/choosing-beautician-1024_2x.webp 2x,
+                                           /img/beautician/1/choosing-beautician-1024_3x.webp 3x,
+                                           /img/beautician/1/choosing-beautician-1024_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 1025px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/1/choosing-beautician-1440_1x.webp 1x,
+                                           /img/beautician/1/choosing-beautician-1440_2x.webp 2x,
+                                           /img/beautician/1/choosing-beautician-1440_3x.webp 3x,
+                                           /img/beautician/1/choosing-beautician-1440_4x.webp 4x
+                                       ">
+                                        <img loading="lazy" data-src="/img/beautician/1/choosing-beautician-1440.jpg" alt="MDN" />
+                                    </picture>
+                                </a>
+                                <div class="picture-container__progress-bar"></div>
+                            </div>
+                            <div class="product-description">
+                                <div class="product-propherties">
+                                    <div class="proptherties">
+                                        <span>30 мл</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="new-price">2 510 гpн</span>
+                                    </div>
+                                </div>
+                                <a href="#" title="Add To Cart" class="add-to-cart"></a>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <h4><a href="#" title="Debeus">Debeus</a></h4>
+                            <h2><a href="#" title="Aнтивікoвa cиpoвaткa">Aнтивікoвa cиpoвaткa</a></h2>
+                            <span>для глибoкoї peвітaлізaції зі cпікулoю тa цeліcoмaми</span>
+                            <div class="product-image">
+                                <a href="#" title="" class="bestseller-badge">
+                                    <span>Косметолог рекомендує</span>
+                                </a>
+                                <!-- <a href="#" title="" class="discount-badge"><span>-20%</span></a>-->
+                                <a href="#" title="" class="add-to-favorite"></a>
+                                <a href="#" title="" class="picture-container">
+                                    <picture class="section-picture">
+                                        <source
+                                                media="(max-width: 767px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/2/choosing-beautician-376_1x.webp 1x,
+                                           /img/beautician/2/choosing-beautician-376_2x.webp 2x,
+                                           /img/beautician/2/choosing-beautician-376_3x.webp 3x,
+                                           /img/beautician/2/choosing-beautician-376_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 768px) and (max-width: 1024px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/2/choosing-beautician-1024_1x.webp 1x,
+                                           /img/beautician/2/choosing-beautician-1024_2x.webp 2x,
+                                           /img/beautician/2/choosing-beautician-1024_3x.webp 3x,
+                                           /img/beautician/2/choosing-beautician-1024_4x.webp 4x
+                                       ">
+                                        <source
+                                                media="(min-width: 1025px)"
+                                                type="image/webp"
+                                                data-srcset="
+                                           /img/beautician/2/choosing-beautician-1440_1x.webp 1x,
+                                           /img/beautician/2/choosing-beautician-1440_2x.webp 2x,
+                                           /img/beautician/2/choosing-beautician-1440_3x.webp 3x,
+                                           /img/beautician/2/choosing-beautician-1440_4x.webp 4x
+                                       ">
+                                        <img loading="lazy" data-src="/img/beautician/2/choosing-beautician-1440.jpg" alt="MDN" />
+                                    </picture>
+                                </a>
+                                <div class="picture-container__progress-bar"></div>
+                            </div>
+                            <div class="product-description">
+                                <div class="product-propherties">
+                                    <div class="proptherties">
+                                        <span>30 мл</span>
+                                    </div>
+                                    <div class="price">
+                                        <span class="new-price">2 510 гpн</span>
+                                    </div>
+                                </div>
+                                <a href="#" title="Add To Cart" class="add-to-cart"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section-pagination choosing-beautician-section-pagination">
+                    <div class="swiper-button-prev choosing-beautician-swiper-button-prev"></div>
+                    <div class="swiper-button-next choosing-beautician-swiper-button-next"></div>
+                </div>
+                <div class="swiper-pagination choosing-beautician-swiper-pagination"></div>
+            </div>
+        </section>
+        <section class="about-us">
+            <div class="section-content">
+                <div class="description">
+                    <div class="logo">
+                        <img src="/img/icons/about-us.svg" alt="About Us" />
+                    </div>
+                    <h2 class="title">Кожна шкіра має історію. Ми піклуємося про твою.</h2>
+                    <div class="content">
+                        <p>Кoмпaнія RAMOSU – єдиний oфіційний пpeдcтaвник тa пpямий імпopтep в Укpaїні пpeміaльниx кopeйcькиx бpeндів пpoфecійнoї кocмeтики для кocмeтoлoгів тa клінік кpacи.</p>
+                        <a class="more-about-us" href="#" title="Більше про нас">
+                            <span>Більше про нас</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="image">
+                    <picture class="section-picture">
+                        <source
+                                media="(max-width: 767px)"
+                                type="image/webp"
+                                srcset="
+                                               /img/about-us/about-us-376_1x.webp 1x,
+                                               /img/about-us/about-us-376_2x.webp 2x,
+                                               /img/about-us/about-us-376_3x.webp 3x,
+                                               /img/about-us/about-us-376_4x.webp 4x
+                                           ">
+                        <source
+                                media="(min-width: 768px) and (max-width: 1023px)"
+                                type="image/webp"
+                                srcset="
+                                               /img/about-us/about-us-1024_1x.webp 1x,
+                                               /img/about-us/about-us-1024_2x.webp 2x,
+                                               /img/about-us/about-us-1024_3x.webp 3x,
+                                               /img/about-us/about-us-1024_4x.webp 4x
+                                           ">
+                        <source
+                                media="(min-width: 1024px)"
+                                type="image/webp"
+                                srcset="
+                                               /img/about-us/about-us-1440_1x.webp 1x,
+                                               /img/about-us/about-us-1440_2x.webp 2x,
+                                               /img/about-us/about-us-1440_3x.webp 3x,
+                                               /img/about-us/about-us-1440_4x.webp 4x
+                                           ">
+                        <img src="/img/about-us/about-us-1440.jpg" alt="MDN" />
+                    </picture>
+                </div>
+            </div>
+        </section>
+        <section class="join-instagram">
+            <div class="section-content">
+                <div class="join-instagram-content">
+                    <div class="content">
+                        <h2>Доєднуйся в інстаграм</h2>
+                        <div class="caption">
+                            <span>@ramosu.com.ua</span>&nbsp;&bull;&nbsp;<span>153 тис.</span>
+                        </div>
+                    </div>
+                    <div class="icon-button mobile">
+                        <img src="/img/icons/join-instagram.svg" alt="" />
+                    </div>
+                    <div class="icon-button tablet desktop">
+                        <span>Перейти в Instagram</span>
+                        <img src="/img/icons/join-instagram.svg" alt="" />
+                    </div>
+                </div>
+                <div class="swiper swiper-section join-instagram-swiper-section">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <picture class="section-picture">
+                                <source
+                                        media="(max-width: 767px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/1/instagram-product-1-376_1x.webp 1x,
+                                               /img/instagram/1/instagram-product-1-376_2x.webp 2x,
+                                               /img/instagram/1/instagram-product-1-376_3x.webp 3x,
+                                               /img/instagram/1/instagram-product-1-376_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 768px) and (max-width: 1023px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/1/instagram-product-1-1024_1x.webp 1x,
+                                               /img/instagram/1/instagram-product-1-1024_2x.webp 2x,
+                                               /img/instagram/1/instagram-product-1-1024_3x.webp 3x,
+                                               /img/instagram/1/instagram-product-1-1024_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 1024px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/1/instagram-product-1-1440_1x.webp 1x,
+                                               /img/instagram/1/instagram-product-1-1440_2x.webp 2x,
+                                               /img/instagram/1/instagram-product-1-1440_3x.webp 3x,
+                                               /img/instagram/1/instagram-product-1-1440_4x.webp 4x
+                                           ">
+                                <img src="/img/instagram/1/instagram-product-1-376.jpg" alt="Instagram Product 1" />
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture class="section-picture">
+                                <source
+                                        media="(max-width: 767px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/2/instagram-product-2-376_1x.webp 1x,
+                                               /img/instagram/2/instagram-product-2-376_2x.webp 2x,
+                                               /img/instagram/2/instagram-product-2-376_3x.webp 3x,
+                                               /img/instagram/2/instagram-product-2-376_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 768px) and (max-width: 1023px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/2/instagram-product-2-1024_1x.webp 1x,
+                                               /img/instagram/2/instagram-product-2-1024_2x.webp 2x,
+                                               /img/instagram/2/instagram-product-2-1024_3x.webp 3x,
+                                               /img/instagram/2/instagram-product-2-1024_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 1024px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/2/instagram-product-2-1440_1x.webp 1x,
+                                               /img/instagram/2/instagram-product-2-1440_2x.webp 2x,
+                                               /img/instagram/2/instagram-product-2-1440_3x.webp 3x,
+                                               /img/instagram/2/instagram-product-2-1440_4x.webp 4x
+                                           ">
+                                <img src="/img/instagram/2/instagram-product-2-376.jpg" alt="Instagram Product 2" />
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture class="section-picture">
+                                <source
+                                        media="(max-width: 767px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/3/instagram-product-3-376_1x.webp 1x,
+                                               /img/instagram/3/instagram-product-3-376_2x.webp 2x,
+                                               /img/instagram/3/instagram-product-3-376_3x.webp 3x,
+                                               /img/instagram/3/instagram-product-3-376_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 768px) and (max-width: 1023px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/3/instagram-product-3-1024_1x.webp 1x,
+                                               /img/instagram/3/instagram-product-3-1024_2x.webp 2x,
+                                               /img/instagram/3/instagram-product-3-1024_3x.webp 3x,
+                                               /img/instagram/3/instagram-product-3-1024_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 1024px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/3/instagram-product-3-1440_1x.webp 1x,
+                                               /img/instagram/3/instagram-product-3-1440_2x.webp 2x,
+                                               /img/instagram/3/instagram-product-3-1440_3x.webp 3x,
+                                               /img/instagram/3/instagram-product-3-1440_4x.webp 4x
+                                           ">
+                                <img src="/img/instagram/3/instagram-product-3-376.jpg" alt="Instagram Product 3" />
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture class="section-picture">
+                                <source
+                                        media="(max-width: 767px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/4/instagram-product-4-376_1x.webp 1x,
+                                               /img/instagram/4/instagram-product-4-376_2x.webp 2x,
+                                               /img/instagram/4/instagram-product-4-376_3x.webp 3x,
+                                               /img/instagram/4/instagram-product-4-376_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 768px) and (max-width: 1023px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/4/instagram-product-4-1024_1x.webp 1x,
+                                               /img/instagram/4/instagram-product-4-1024_2x.webp 2x,
+                                               /img/instagram/4/instagram-product-4-1024_3x.webp 3x,
+                                               /img/instagram/4/instagram-product-4-1024_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 1024px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/4/instagram-product-4-1440_1x.webp 1x,
+                                               /img/instagram/4/instagram-product-4-1440_2x.webp 2x,
+                                               /img/instagram/4/instagram-product-4-1440_3x.webp 3x,
+                                               /img/instagram/4/instagram-product-4-1440_4x.webp 4x
+                                           ">
+                                <img src="/img/instagram/4/instagram-product-4-376.jpg" alt="Instagram Product 4" />
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture class="section-picture">
+                                <source
+                                        media="(max-width: 767px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/5/instagram-product-5-376_1x.webp 1x,
+                                               /img/instagram/5/instagram-product-5-376_2x.webp 2x,
+                                               /img/instagram/5/instagram-product-5-376_3x.webp 3x,
+                                               /img/instagram/5/instagram-product-5-376_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 768px) and (max-width: 1023px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/5/instagram-product-5-1024_1x.webp 1x,
+                                               /img/instagram/5/instagram-product-5-1024_2x.webp 2x,
+                                               /img/instagram/5/instagram-product-5-1024_3x.webp 3x,
+                                               /img/instagram/5/instagram-product-5-1024_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 1024px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/5/instagram-product-5-1440_1x.webp 1x,
+                                               /img/instagram/5/instagram-product-5-1440_2x.webp 2x,
+                                               /img/instagram/5/instagram-product-5-1440_3x.webp 3x,
+                                               /img/instagram/5/instagram-product-5-1440_4x.webp 4x
+                                           ">
+                                <img src="/img/instagram/5/instagram-product-5-376.jpg" alt="Instagram Product 5" />
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture class="section-picture">
+                                <source
+                                        media="(max-width: 767px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/1/instagram-product-1-376_1x.webp 1x,
+                                               /img/instagram/1/instagram-product-1-376_2x.webp 2x,
+                                               /img/instagram/1/instagram-product-1-376_3x.webp 3x,
+                                               /img/instagram/1/instagram-product-1-376_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 768px) and (max-width: 1023px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/1/instagram-product-1-1024_1x.webp 1x,
+                                               /img/instagram/1/instagram-product-1-1024_2x.webp 2x,
+                                               /img/instagram/1/instagram-product-1-1024_3x.webp 3x,
+                                               /img/instagram/1/instagram-product-1-1024_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 1024px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/1/instagram-product-1-1440_1x.webp 1x,
+                                               /img/instagram/1/instagram-product-1-1440_2x.webp 2x,
+                                               /img/instagram/1/instagram-product-1-1440_3x.webp 3x,
+                                               /img/instagram/1/instagram-product-1-1440_4x.webp 4x
+                                           ">
+                                <img src="/img/instagram/1/instagram-product-1-376.jpg" alt="Instagram Product 1" />
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture class="section-picture">
+                                <source
+                                        media="(max-width: 767px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/2/instagram-product-2-376_1x.webp 1x,
+                                               /img/instagram/2/instagram-product-2-376_2x.webp 2x,
+                                               /img/instagram/2/instagram-product-2-376_3x.webp 3x,
+                                               /img/instagram/2/instagram-product-2-376_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 768px) and (max-width: 1023px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/2/instagram-product-2-1024_1x.webp 1x,
+                                               /img/instagram/2/instagram-product-2-1024_2x.webp 2x,
+                                               /img/instagram/2/instagram-product-2-1024_3x.webp 3x,
+                                               /img/instagram/2/instagram-product-2-1024_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 1024px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/2/instagram-product-2-1440_1x.webp 1x,
+                                               /img/instagram/2/instagram-product-2-1440_2x.webp 2x,
+                                               /img/instagram/2/instagram-product-2-1440_3x.webp 3x,
+                                               /img/instagram/2/instagram-product-2-1440_4x.webp 4x
+                                           ">
+                                <img src="/img/instagram/2/instagram-product-2-376.jpg" alt="Instagram Product 2" />
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture class="section-picture">
+                                <source
+                                        media="(max-width: 767px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/3/instagram-product-3-376_1x.webp 1x,
+                                               /img/instagram/3/instagram-product-3-376_2x.webp 2x,
+                                               /img/instagram/3/instagram-product-3-376_3x.webp 3x,
+                                               /img/instagram/3/instagram-product-3-376_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 768px) and (max-width: 1023px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/3/instagram-product-3-1024_1x.webp 1x,
+                                               /img/instagram/3/instagram-product-3-1024_2x.webp 2x,
+                                               /img/instagram/3/instagram-product-3-1024_3x.webp 3x,
+                                               /img/instagram/3/instagram-product-3-1024_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 1024px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/3/instagram-product-3-1440_1x.webp 1x,
+                                               /img/instagram/3/instagram-product-3-1440_2x.webp 2x,
+                                               /img/instagram/3/instagram-product-3-1440_3x.webp 3x,
+                                               /img/instagram/3/instagram-product-3-1440_4x.webp 4x
+                                           ">
+                                <img src="/img/instagram/3/instagram-product-3-376.jpg" alt="Instagram Product 3" />
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture class="section-picture">
+                                <source
+                                        media="(max-width: 767px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/4/instagram-product-4-376_1x.webp 1x,
+                                               /img/instagram/4/instagram-product-4-376_2x.webp 2x,
+                                               /img/instagram/4/instagram-product-4-376_3x.webp 3x,
+                                               /img/instagram/4/instagram-product-4-376_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 768px) and (max-width: 1023px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/4/instagram-product-4-1024_1x.webp 1x,
+                                               /img/instagram/4/instagram-product-4-1024_2x.webp 2x,
+                                               /img/instagram/4/instagram-product-4-1024_3x.webp 3x,
+                                               /img/instagram/4/instagram-product-4-1024_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 1024px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/4/instagram-product-4-1440_1x.webp 1x,
+                                               /img/instagram/4/instagram-product-4-1440_2x.webp 2x,
+                                               /img/instagram/4/instagram-product-4-1440_3x.webp 3x,
+                                               /img/instagram/4/instagram-product-4-1440_4x.webp 4x
+                                           ">
+                                <img src="/img/instagram/4/instagram-product-4-376.jpg" alt="Instagram Product 4" />
+                            </picture>
+                        </div>
+                        <div class="swiper-slide">
+                            <picture class="section-picture">
+                                <source
+                                        media="(max-width: 767px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/5/instagram-product-5-376_1x.webp 1x,
+                                               /img/instagram/5/instagram-product-5-376_2x.webp 2x,
+                                               /img/instagram/5/instagram-product-5-376_3x.webp 3x,
+                                               /img/instagram/5/instagram-product-5-376_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 768px) and (max-width: 1023px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/5/instagram-product-5-1024_1x.webp 1x,
+                                               /img/instagram/5/instagram-product-5-1024_2x.webp 2x,
+                                               /img/instagram/5/instagram-product-5-1024_3x.webp 3x,
+                                               /img/instagram/5/instagram-product-5-1024_4x.webp 4x
+                                           ">
+                                <source
+                                        media="(min-width: 1024px)"
+                                        type="image/webp"
+                                        srcset="
+                                               /img/instagram/5/instagram-product-5-1440_1x.webp 1x,
+                                               /img/instagram/5/instagram-product-5-1440_2x.webp 2x,
+                                               /img/instagram/5/instagram-product-5-1440_3x.webp 3x,
+                                               /img/instagram/5/instagram-product-5-1440_4x.webp 4x
+                                           ">
+                                <img src="/img/instagram/5/instagram-product-5-376.jpg" alt="Instagram Product 5" />
+                            </picture>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="faq">
+            <div class="section-content">
+                <h2>Запитання та відповіді</h2>
+                <div class="faq-wrapper">
+                    <div class="faq-item">
+                        <a href="#" title="" class="question">
+                            Професійна корейська косметика від RAMOSU - ваш секрет ідеальної шкіри
+                        </a>
+                        <p class="answer">
+                            Молодість, здоров'я й абсолютний спокій - це те, що найскладніше зберегти в сучасному світі, що швидко розвивається. Незважаючи на труднощі, кожна дівчина намагається зберегти свіжість обличчя і тіла максимально довго.
+                            Професійна корейська доглядова косметика в Україні вже не перший рік тримається на топових позиціях. Це пояснюється високою ефективністю професійних косметичних засобів у поєднанні з доступністю.  Великий вибір, складові, що працюють, привабливий дизайн і швидке вирішення, a не маскування проблеми відрізняють оригінальну корейську проф косметику від мас-маркету. Навіть перебуваючи далеко від дому, потрібно піклуватися про збереження природної краси і здоров'я своєї шкіри.
+                            Купити на сайті корейську доглядову косметику в Україні з доставкою в будь-яке місто і навіть по країнах Європи робить б'юті-шопінг ще доступнішим.
+                        </p>
+                    </div>
+                    <div class="faq-item">
+                        <a href="#" title="" class="question">
+                            Бpeнди кopeйcькoї пpoфecійнoї кocмeтики, пpeдcтaвлeні нa RAMOSU
+                        </a>
+                        <p class="answer">
+                            Молодість, здоров'я й абсолютний спокій - це те, що найскладніше зберегти в сучасному світі, що швидко розвивається. Незважаючи на труднощі, кожна дівчина намагається зберегти свіжість обличчя і тіла максимально довго.
+                            Професійна корейська доглядова косметика в Україні вже не перший рік тримається на топових позиціях. Це пояснюється високою ефективністю професійних косметичних засобів у поєднанні з доступністю.  Великий вибір, складові, що працюють, привабливий дизайн і швидке вирішення, a не маскування проблеми відрізняють оригінальну корейську проф косметику від мас-маркету. Навіть перебуваючи далеко від дому, потрібно піклуватися про збереження природної краси і здоров'я своєї шкіри.
+                            Купити на сайті корейську доглядову косметику в Україні з доставкою в будь-яке місто і навіть по країнах Європи робить б'юті-шопінг ще доступнішим.
+                        </p>
+                    </div>
+                    <div class="faq-item">
+                        <a href="#" title="" class="question">
+                            Дe купити кopeйcьку кocмeтику в Укpaїні?
+                        </a>
+                        <p class="answer">
+                            Молодість, здоров'я й абсолютний спокій - це те, що найскладніше зберегти в сучасному світі, що швидко розвивається. Незважаючи на труднощі, кожна дівчина намагається зберегти свіжість обличчя і тіла максимально довго.
+                            Професійна корейська доглядова косметика в Україні вже не перший рік тримається на топових позиціях. Це пояснюється високою ефективністю професійних косметичних засобів у поєднанні з доступністю.  Великий вибір, складові, що працюють, привабливий дизайн і швидке вирішення, a не маскування проблеми відрізняють оригінальну корейську проф косметику від мас-маркету. Навіть перебуваючи далеко від дому, потрібно піклуватися про збереження природної краси і здоров'я своєї шкіри.
+                            Купити на сайті корейську доглядову косметику в Україні з доставкою в будь-яке місто і навіть по країнах Європи робить б'юті-шопінг ще доступнішим.
+                        </p>
+                    </div>
+                    <div class="faq-item">
+                        <a href="#" title="" class="question">
+                            Як підібрати професійну корейську косметику на сайті Рамосу?
+                        </a>
+                        <p class="answer">
+                            Молодість, здоров'я й абсолютний спокій - це те, що найскладніше зберегти в сучасному світі, що швидко розвивається. Незважаючи на труднощі, кожна дівчина намагається зберегти свіжість обличчя і тіла максимально довго.
+                            Професійна корейська доглядова косметика в Україні вже не перший рік тримається на топових позиціях. Це пояснюється високою ефективністю професійних косметичних засобів у поєднанні з доступністю.  Великий вибір, складові, що працюють, привабливий дизайн і швидке вирішення, a не маскування проблеми відрізняють оригінальну корейську проф косметику від мас-маркету. Навіть перебуваючи далеко від дому, потрібно піклуватися про збереження природної краси і здоров'я своєї шкіри.
+                            Купити на сайті корейську доглядову косметику в Україні з доставкою в будь-яке місто і навіть по країнах Європи робить б'юті-шопінг ще доступнішим.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-content-top">
+                <nav class="footer-menu">
+                    <ul class="footer-main-menu">
+                        <li>
+                            <a href="#" title="">Основні розділи</a>
+                            <ul class="footer-sub-menu">
+                                <li><a href="#" title="">Про нас</a></li>
+                                <li><a href="#" title="">Контакти</a></li>
+                                <li><a href="#" title="">Блог</a></li>
+                                <li><a href="#" title="">Сертифікати</a></li>
+                                <li><a href="#" title="">Косметологи</a></li>
+                                <li><a href="#" title="">Акції та знижки</a></li>
+                                <li><a href="#" title="">Доставка і оплата</a></li>
+                                <li><a href="#" title="">Програма лояльності</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#" title="">Категорії</a>
+                            <ul class="footer-sub-menu">
+                                <li><a href="#" title="">Обличчя</a></li>
+                                <li><a href="#" title="">Макіяж</a></li>
+                                <li><a href="#" title="">Волосся</a></li>
+                                <li><a href="#" title="">Догляд за тілом</a></li>
+                                <li><a href="#" title="">Мезоролери</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="contact-information">
+                    <h4>Контактна інформація</h4>
+                    <div class="contact-information-wrapper">
+                        <div class="location">м. Kиїв, вул. Kpacилівcькa, 7, oфіc 401</div>
+                        <div class="phone">+38 (067) 108 04 27</div>
+                        <div class="email">info@ramosu.com.ua</div>
+                    </div>
+                </div>
+                <div class="language">
+                    <label for="language">Виберіть мову:</label>
+                    <select id="language" name="language">
+                        <option value="ua">UA</option>
+                        <option value="en">EN</option>
+                        <option value="ru">RU</option>
+                    </select>
+                </div>
+            </div>
+            <div class="footer-social">
+                <h4>Соціальні мережі</h4>
+                <div class="footer-social-wrapper">
+                    <a href="#" title="Instagram" class="instagram"></a>
+                    <a href="#" title="Telegram" class="telegram"></a>
+                    <a href="#" title="Youtube" class="youtube"></a>
+                    <a href="#" title="Facebook" class="facebook"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-image">
+            <picture>
+                <source
+                        media="(max-width: 767px)"
+                        type="image/webp"
+                        srcset="
+                                               /img/footer/footer-376_1x.webp 1x,
+                                               /img/footer/footer-376_2x.webp 2x,
+                                               /img/footer/footer-376_3x.webp 3x,
+                                               /img/footer/footer-376_4x.webp 4x
+                                           ">
+                <source
+                        media="(min-width: 768px) and (max-width: 1024px)"
+                        type="image/webp"
+                        srcset="
+                                               /img/footer/footer-1024_1x.webp 1x,
+                                               /img/footer/footer-1024_2x.webp 2x,
+                                               /img/footer/footer-1024_3x.webp 3x,
+                                               /img/footer/footer-1024_4x.webp 4x
+                                           ">
+                <source
+                        media="(min-width: 1025px)"
+                        type="image/webp"
+                        srcset="
+                                               /img/footer/footer-1440_1x.webp 1x,
+                                               /img/footer/footer-1440_2x.webp 2x,
+                                               /img/footer/footer-1440_3x.webp 3x,
+                                               /img/footer/footer-1440_4x.webp 4x
+                                           ">
+                <img src="/img/footer/footer-1440.png" alt="Footer" />
+            </picture>
+        </div>
+        <div class="footer-content-bottom">
+            <div class="footer-logo">
+                <picture>
+                    <source
+                            media="(max-width: 767px)"
+                            type="image/webp"
+                            srcset="
+                                               /img/footer/footer-logo-376_1x.webp 1x,
+                                               /img/footer/footer-logo-376_2x.webp 2x,
+                                               /img/footer/footer-logo-376_3x.webp 3x,
+                                               /img/footer/footer-logo-376_4x.webp 4x
+                                           ">
+                    <source
+                            media="(min-width: 768px) and (max-width: 1024px)"
+                            type="image/webp"
+                            srcset="
+                                               /img/footer/footer-logo-1024_1x.webp 1x,
+                                               /img/footer/footer-logo-1024_2x.webp 2x,
+                                               /img/footer/footer-logo-1024_3x.webp 3x,
+                                               /img/footer/footer-logo-1024_4x.webp 4x
+                                           ">
+                    <source
+                            media="(min-width: 1025px)"
+                            type="image/webp"
+                            srcset="
+                                               /img/footer/footer-logo-1440_1x.webp 1x,
+                                               /img/footer/footer-logo-1440_2x.webp 2x,
+                                               /img/footer/footer-logo-1440_3x.webp 3x,
+                                               /img/footer/footer-logo-1440_4x.webp 4x
+                                           ">
+                    <img src="/img/footer/footer-logo-1440.png" alt="Footer" />
+                </picture>
+            </div>
+            <div class="footer-content-bottom-wrapper">
+                <div class="payments-logos">
+                    <img src="/img/icons/mastercard.svg" alt="Mastercard" />
+                    <img src="/img/icons/visa.svg" alt="Visa" />
+                    <img src="/img/icons/google-pay.svg" alt="Google Pay" />
+                    <img src="/img/icons/apple-pay.svg" alt="Apple Pay" />
+                </div>
+                <div class="copyrights">
+                    <div class="copy">Copyright &copy; 2025</div>
+                    <div class="terms-and-policy">
+                        <a href="#" title="Terms and Conditions">Terms and Conditions</a>&nbsp;|&nbsp;
+                        <a href="#" title="Privacy Policy">Privacy Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

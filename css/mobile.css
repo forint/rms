@@ -1,0 +1,2577 @@
+/** Mobile Styles **/
+@media only screen and (max-width: 767px) {
+    .tablet, .desktop {
+        display: none;
+    }
+
+    .page-wrapper {
+        header {
+            height: 100%;
+            background-image: url("/image/hero/hero-376.jpg");
+            background-repeat: no-repeat;
+            background-position: top center;
+            background-size: cover;
+            > .header-content {
+                .tabbar {
+                    box-sizing: border-box;
+                    display: flex;
+                    flex-direction: row;
+                    align-items: center;
+                    padding: 8px 16px;
+                    gap: 8px;
+                    position: fixed;
+                    width: 100%;
+                    height: 60px;
+                    left: 0px;
+                    bottom: 0;
+                    background: rgba(255, 252, 250, 0.2);
+                    backdrop-filter: blur(50px);
+
+                    ul {
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: space-evenly;
+                        column-gap: 8px;
+                        padding: 0;
+
+                        li {
+                            list-style-type: none;
+                            padding: 0;
+                            margin: 0;
+
+                            > a {
+                                width: 62.4px;
+                                height: 46px;
+                                font-family: 'Nunito Sans';
+                                font-style: normal;
+                                font-weight: 400;
+                                font-size: 12px;
+                                line-height: 130%;
+                                text-align: center;
+                                color: #42202D;
+                                display: flex;
+                                flex-direction: column;
+                                justify-content: flex-end;
+                                text-decoration: none;
+
+                                > i {
+                                    display: inline-flex;
+                                    width: 100%;
+                                    height: 20px;
+                                }
+
+                                > i.tabbar-home {
+                                    background: url("/img/icons/tabbar-home.svg") no-repeat center center;
+                                }
+
+                                > i.tabbar-catalogue {
+                                    background: url("/img/icons/tabbar-catalogue.svg") no-repeat center center;
+                                }
+
+                                > i.tabbar-favorite {
+                                    background: url("/img/icons/tabbar-favorite.svg") no-repeat center center;
+                                }
+
+                                > i.tabbar-basket {
+                                    background: url("/img/icons/tabbar-basket.svg") no-repeat center center;
+                                }
+
+                                > i.tabbar-account {
+                                    background: url("/img/icons/tabbar-account.svg") no-repeat center center;
+                                }
+                            }
+
+                            &.active {
+                                > a {
+                                    position: relative;
+
+                                    .tabbar-active-marker {
+                                        color: #ffffff;
+                                        display: flex;
+                                        flex-direction: column;
+                                        justify-content: center;
+                                        align-items: center;
+                                        padding: 3px;
+                                        width: 16px;
+                                        height: 16px;
+                                        background: #930039;
+                                        border-radius: 100px;
+                                        flex: none;
+                                        order: 0;
+                                        flex-grow: 0;
+
+                                        position: absolute;
+                                        top: 2px;
+                                        left: 32px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .menu {
+                    min-width: 100px;
+                    width: 316px;
+                    max-width: 320px;
+                    background-color: #ffffff;
+                    text-align: left;
+                    padding: 32px 16px;
+
+                    nav {
+                        color: #fff;
+
+                        ul {
+                            list-style-type: none;
+                            margin: 0;
+                            padding: 0;
+
+                            &.main-menu {
+                                li {
+                                    margin-bottom: 24px;
+
+                                    > a {
+                                        display: block;
+                                        width: 100%;
+                                        height: 29px;
+                                        font-family: 'Oswald';
+                                        font-style: normal;
+                                        font-weight: 400;
+                                        font-size: 24px;
+                                        line-height: 120%;
+                                        /* identical to box height, or 29px */
+                                        text-transform: uppercase;
+                                        text-decoration: none;
+                                        color: #42202D;
+                                        flex: none;
+                                        order: 0;
+                                        flex-grow: 0;
+                                    }
+
+                                    &.sub-menu {
+
+                                        ul {
+                                            visibility: hidden;
+                                            height: 0;
+                                        }
+                                    }
+                                }
+                            }
+
+                            &.secondary-menu {
+                                margin-top: 64px;
+
+                                li {
+                                    margin-bottom: 24px;
+
+                                    > a {
+                                        display: block;
+                                        width: 100%;
+                                        height: 19px;
+                                        font-family: 'Nunito Sans';
+                                        font-style: normal;
+                                        font-weight: 600;
+                                        font-size: 16px;
+                                        line-height: 120%;
+                                        color: #42202D;
+                                        flex: none;
+                                        order: 0;
+                                        flex-grow: 0;
+                                        text-decoration: none;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    .contact-callme {
+                        margin-top: 64px;
+
+                        .phone {
+                            height: 18px;
+                            font-family: 'Nunito Sans';
+                            font-style: normal;
+                            font-weight: 600;
+                            font-size: 14px;
+                            line-height: 130%;
+                            display: flex;
+                            align-items: center;
+                            color: #42202D;
+                            margin-bottom: 24px;
+                            flex: none;
+                            order: 1;
+                            flex-grow: 0;
+
+                            > i {
+                                display: block;
+                                width: 20px;
+                                height: 20px;
+                                background: url("/img/icons/solar_phone-outline.svg") no-repeat top left;
+                                margin-right: 8px;
+                            }
+                        }
+
+                        button {
+                            box-sizing: border-box;
+                            display: flex;
+                            flex-direction: row;
+                            justify-content: center;
+                            align-items: center;
+                            padding: 10px 24px;
+                            gap: 4px;
+                            color: #930039;
+                            width: 100%;
+                            height: 38px;
+                            background: #FFFCFA;
+                            border: 1px solid #930039;
+                            border-radius: 100px;
+                            flex: none;
+                            order: 1;
+                            align-self: stretch;
+                            flex-grow: 0;
+
+                        }
+                    }
+
+                    .share {
+                        display: flex;
+                        flex-direction: row;
+                        align-items: center;
+                        padding: 0px;
+                        gap: 10px;
+                        margin: 70px auto 0;
+                        height: 38px;
+                        flex: none;
+                        order: 1;
+                        flex-grow: 0;
+
+                        > a {
+                            display: block;
+                            width: 38px;
+                            height: 38px;
+
+                            &.instagram {
+                                background: url("/img/icons/instagram.svg") no-repeat top left;
+                            }
+
+                            &.telegram {
+                                background: url("/img/icons/telegram.svg") no-repeat top left;
+                            }
+
+                            &.youtube {
+                                background: url("/img/icons/youtube.svg") no-repeat top left;
+                            }
+
+                            &.facebook {
+                                background: url("/img/icons/facebook.svg") no-repeat top left;
+                            }
+                        }
+                    }
+
+                    .close {
+                        position: absolute;
+                        top: 32px;
+                        right: 16px;
+                        z-index: 3;
+                        width: 24px;
+                        height: 24px;
+                        background: url("/img/icons/close.svg") no-repeat top left;
+                    }
+                }
+
+                .content {
+                    /*min-height: 810px;*/
+                    .swiper-wrapper {
+                        position: relative;
+                        width: 100%;
+                        height: 100%;
+                        z-index: 1;
+                        min-height: 728px;
+                        .swiper-slide {
+                            position: relative;
+                            /*display: flex;*/
+                            /*flex-direction: column;*/
+                            > .hero-title {
+                                position: absolute;
+                                top: 104px;
+                                left: 16px;
+                                z-index: 2;
+
+                                > h1 {
+                                    padding: 0;
+                                    margin: 0;
+                                    width: 344px;
+                                    font-family: 'Oswald';
+                                    font-style: normal;
+                                    font-weight: 300;
+                                    font-size: 40px;
+                                    line-height: 120%;
+                                    text-transform: uppercase;
+                                    color: #FFFCFA;
+                                }
+
+                                > h2 {
+                                    padding: 20px 0 0 0;
+                                    margin: 0;
+                                    width: 299px;
+                                    font-family: 'Nunito Sans';
+                                    font-style: normal;
+                                    font-weight: 400;
+                                    font-size: 14px;
+                                    line-height: 130%;
+                                    color: #FFFCFA;
+
+                                }
+
+
+                                > a.more {
+                                    position: absolute;
+                                    top: 500px;
+                                    left: 0px;
+                                    z-index: 2;
+                                    text-decoration: none;
+                                    display: flex;
+                                    flex-direction: row;
+                                    justify-content: center;
+                                    align-items: center;
+                                    padding: 10px 0;
+                                    gap: 4px;
+                                    width: 165px;
+                                    height: 20px;
+                                    background: #FFFCFA;
+                                    border-radius: 100px;
+
+                                    > span {
+                                        width: 117px;
+                                        height: 18px;
+                                        font-family: 'Nunito Sans';
+                                        font-style: normal;
+                                        font-weight: 600;
+                                        font-size: 14px;
+                                        line-height: 130%;
+                                        text-align: center;
+                                        color: #42202D;
+                                    }
+                                }
+                            }
+
+                            > .hero-slider-image {
+                                position: absolute;
+                                top: 0;
+                                left: 0;
+                                width: 100%;
+
+                                picture {
+                                    > img {
+                                        width: 100%;
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    .swiper-pagination-progressbar {
+                        top: 676px;
+                        left: 16px;
+                        width: calc(100% - 32px);
+                        background-color: transparent;
+                        .swiper-pagination-progressbar-fill {
+                            background-color: transparent;
+                            transform: unset;
+                            margin-right: 6.67px;
+                        }
+                    }
+
+                    .swiper-fraction {
+                        color: #ffffff;
+                        position: absolute;
+                        left: 16px;
+                        top: 686px;
+                        z-index: 10;
+                        font-size: 0.875rem;
+                        font-weight: bold;
+                    }
+                }
+
+                .menu-button {
+                    width: 24px;
+                    height: 24px;
+                    position: absolute;
+                    top: 28px;
+                    left: 40px;
+                    cursor: pointer;
+                    -webkit-transition: 0.3s;
+                    transition: 0.3s;
+                    z-index: 4;
+
+                    > i.bar {
+                        display: block;
+                        width: 24px;
+                        height: 24px;
+                        background: url("/img/icons/menu-bar.svg") no-repeat top left;
+                    }
+                }
+            }
+        }
+
+        main {
+            > section {
+                box-sizing: border-box;
+                padding: 40px 16px;
+
+                > .section-content {
+                    width: 100%;
+
+                    > h2 {
+                        font-family: 'Oswald';
+                        font-style: normal;
+                        font-weight: 400;
+                        font-size: 40px;
+                        line-height: 120%;
+                        text-transform: uppercase;
+                        color: #42202D;
+                        flex: none;
+                        order: 0;
+                        align-self: stretch;
+                        flex-grow: 0;
+                        margin: 0;
+                        padding: 0;
+                    }
+
+                    > a {
+                        display: inline-block;
+                        margin-top: 16px;
+                        height: 16px;
+                        font-family: 'Nunito Sans';
+                        font-style: normal;
+                        font-weight: 600;
+                        font-size: 12px;
+                        line-height: 130%;
+                        /* identical to box height, or 16px */
+                        text-transform: uppercase;
+                        color: #930039;
+                        flex: none;
+                        order: 1;
+                        flex-grow: 0;
+                        text-decoration: none;
+
+                    }
+
+                    > .swiper {
+                        position: static;
+
+                        .swiper-wrapper {
+                            margin: 32px 0;
+
+                            .swiper-slide {
+                                width: auto;
+
+                                > h4 {
+                                    > a {
+                                        width: 300px;
+                                        height: 18px;
+                                        font-family: 'Nunito Sans';
+                                        font-style: normal;
+                                        font-weight: 400;
+                                        font-size: 14px;
+                                        line-height: 130%;
+                                        text-transform: uppercase;
+                                        text-decoration: none;
+                                        color: #42202D;
+                                        flex: none;
+                                        order: 0;
+                                        align-self: stretch;
+                                        flex-grow: 0;
+                                    }
+                                }
+
+                                > h2 {
+                                    > a {
+                                        width: 300px;
+                                        height: 26px;
+                                        font-family: 'Oswald';
+                                        font-style: normal;
+                                        font-weight: 400;
+                                        font-size: 24px;
+                                        line-height: 110%;
+                                        /* or 26px */
+                                        text-transform: uppercase;
+                                        text-decoration: none;
+                                        color: #42202D;
+                                        flex: none;
+                                        order: 1;
+                                        align-self: stretch;
+                                        flex-grow: 0;
+
+                                    }
+                                }
+
+                                > span {
+                                    display: inline-block;
+                                    width: 300px;
+                                    height: 18px;
+                                    font-family: 'Nunito Sans';
+                                    font-style: normal;
+                                    font-weight: 400;
+                                    font-size: 14px;
+                                    line-height: 130%;
+                                    color: #42202D;
+
+                                }
+
+                                > .product-image {
+                                    position: relative;
+                                    margin-top: 16px;
+
+                                    > a.bestseller-badge {
+                                        box-sizing: border-box;
+                                        display: flex;
+                                        flex-direction: row;
+                                        justify-content: center;
+                                        align-items: center;
+                                        padding: 4px 8px;
+                                        gap: 4px;
+                                        position: absolute;
+                                        height: 24px;
+                                        left: 12px;
+                                        top: 12px;
+                                        background: rgba(255, 255, 255, 0.2);
+                                        text-decoration: none;
+                                        border: 1px solid #D9D0D1;
+                                        backdrop-filter: blur(15px);
+                                        /* Note: backdrop-filter has minimal browser support */
+                                        border-radius: 100px;
+
+                                        > span {
+                                            height: 16px;
+                                            font-family: 'Nunito Sans';
+                                            font-style: normal;
+                                            font-weight: 600;
+                                            font-size: 12px;
+                                            line-height: 130%;
+                                            display: flex;
+                                            align-items: flex-end;
+                                            text-align: center;
+                                            text-transform: uppercase;
+                                            color: #42202D;
+                                            flex: none;
+                                            order: 1;
+                                            flex-grow: 0;
+                                        }
+                                    }
+
+                                    > a.discount-badge {
+                                        /* Badges */
+
+                                        /* Auto layout */
+                                        display: flex;
+                                        flex-direction: row;
+                                        justify-content: center;
+                                        align-items: center;
+
+                                        position: absolute;
+                                        width: 47px;
+                                        height: 24px;
+                                        left: 12px;
+                                        bottom: 12px;
+
+                                        /* Accent */
+                                        background: #98D6D2;
+                                        backdrop-filter: blur(15px);
+                                        /* Note: backdrop-filter has minimal browser support */
+                                        border-radius: 100px;
+
+                                        > span {
+                                            width: 31px;
+                                            height: 16px;
+                                            font-family: 'Nunito Sans';
+                                            font-style: normal;
+                                            font-weight: 600;
+                                            font-size: 12px;
+                                            line-height: 130%;
+                                            display: flex;
+                                            align-items: flex-end;
+                                            text-align: center;
+                                            text-transform: uppercase;
+                                            color: #42202D;
+                                            flex: none;
+                                            order: 0;
+                                            flex-grow: 0;
+                                        }
+
+                                    }
+
+                                    > a.add-to-favorite {
+                                        background: url("/img/icons/add-to-favorite.svg") no-repeat center center;
+                                        position: absolute;
+                                        width: 24px;
+                                        height: 24px;
+                                        right: 12px;
+                                        bottom: 12px;
+                                    }
+
+                                    > a {
+                                        > picture {
+                                            > img {
+
+                                                display: block;
+                                                width: 100%;
+                                            }
+                                        }
+                                    }
+                                }
+
+                                > .product-description {
+                                    display: flex;
+                                    flex-direction: row;
+                                    justify-content: space-between;
+                                    margin-top: 16px;
+
+                                    > .product-propherties {
+                                        > .proptherties {
+                                            width: 238px;
+                                            height: 16px;
+
+                                            /* Body text/XS-SemiBold */
+                                            font-family: 'Nunito Sans';
+                                            font-style: normal;
+                                            font-weight: 600;
+                                            font-size: 12px;
+                                            line-height: 130%;
+                                            /* identical to box height, or 16px */
+
+                                            /* Red grey */
+                                            color: #896C76;
+
+
+                                            /* Inside auto layout */
+                                            flex: none;
+                                            order: 0;
+                                            align-self: stretch;
+                                            flex-grow: 0;
+
+                                        }
+
+                                        > .price {
+                                            > .new-price {
+                                                width: 70px;
+                                                height: 24px;
+                                                font-family: 'Oswald';
+                                                font-style: normal;
+                                                font-weight: 400;
+                                                font-size: 20px;
+                                                line-height: 120%;
+                                                text-align: right;
+                                                color: #42202D;
+                                                flex: none;
+                                                order: 0;
+                                                flex-grow: 0;
+                                                margin-right: 8px;
+                                            }
+
+                                            > .old-price {
+                                                position: relative;
+                                                width: 43px;
+                                                height: 13px;
+                                                font-family: 'Oswald';
+                                                font-style: normal;
+                                                font-weight: 400;
+                                                font-size: 12px;
+                                                line-height: 110%;
+                                                text-align: right;
+                                                color: #896C76;
+
+                                                &:after {
+                                                    content: "";
+                                                    display: block;
+                                                    position: absolute;
+                                                    left: -1px;
+                                                    top: -3px;
+                                                    color: #896C76;
+                                                    width: inherit;
+                                                    height: inherit;
+                                                    border-bottom: 1px solid #896C76;
+                                                    transform: rotate(-16deg);
+                                                }
+
+                                            }
+                                        }
+                                    }
+
+                                    > a.add-to-cart {
+                                        display: flex;
+                                        flex-direction: row;
+                                        justify-content: center;
+                                        align-items: center;
+
+                                        width: 38px;
+                                        height: 38px;
+                                        background-image: url("/img/icons/basket.svg");
+                                        background-color: #930039;
+                                        background-repeat: no-repeat;
+                                        background-position: center center;
+                                        border-radius: 95px;
+
+                                        /* Inside auto layout */
+                                        flex: none;
+                                        order: 1;
+                                        flex-grow: 0;
+
+                                    }
+                                }
+
+                                > .media-image {
+                                    position: relative;
+
+                                    > h2 {
+                                        /* Lofficiel_logo 1 */
+
+                                        /* Auto layout */
+                                        display: flex;
+                                        flex-direction: column;
+                                        align-items: flex-start;
+                                        padding: 6px 9px;
+                                        gap: 15px;
+
+                                        position: absolute;
+                                        width: 169.5px;
+                                        height: 48px;
+                                        left: calc(50% - 169.5px / 2 - 0.25px);
+                                        top: calc(50% - 48px / 2 - 19px);
+
+
+                                    }
+
+                                    > .media-date {
+                                        box-sizing: border-box;
+                                        display: flex;
+                                        flex-direction: row;
+                                        justify-content: center;
+                                        align-items: center;
+                                        padding: 4px 8px;
+                                        gap: 4px;
+
+                                        position: absolute;
+                                        width: 65px;
+                                        height: 24px;
+                                        right: 16px;
+                                        top: 16px;
+
+                                        /* White | 20% */
+                                        background: rgba(255, 255, 255, 0.2);
+                                        /* Grey */
+                                        border: 0.5px solid #D9D0D1;
+                                        backdrop-filter: blur(15px);
+                                        /* Note: backdrop-filter has minimal browser support */
+                                        border-radius: 100px;
+
+                                        > span {
+                                            /* Text label */
+
+                                            width: 49px;
+                                            height: 16px;
+
+                                            /* Body text/XS-SemiBold-UC */
+                                            font-family: 'Nunito Sans';
+                                            font-style: normal;
+                                            font-weight: 600;
+                                            font-size: 12px;
+                                            line-height: 130%;
+                                            /* identical to box height, or 16px */
+                                            display: flex;
+                                            align-items: flex-end;
+                                            text-align: center;
+                                            text-transform: uppercase;
+
+                                            /* Light */
+                                            color: #FFFCFA;
+
+
+                                            /* Inside auto layout */
+                                            flex: none;
+                                            order: 1;
+                                            flex-grow: 0;
+
+                                        }
+                                    }
+
+                                    > .media-title {
+                                        /* Lofficiel_logo 1 */
+
+                                        /* Auto layout */
+                                        display: flex;
+                                        flex-direction: column;
+                                        align-items: flex-start;
+                                        padding: 6px 9px;
+                                        gap: 15px;
+
+                                        position: absolute;
+                                        width: 169.5px;
+                                        height: 48px;
+                                        left: calc(50% - 169.5px / 2 - 0.25px);
+                                        top: calc(50% - 48px / 2 - 19px);
+
+                                    }
+
+                                    > .media-description {
+                                        display: flex;
+                                        flex-direction: row;
+                                        align-items: flex-start;
+                                        padding: 16px 0px 0px 0px;
+                                        gap: 16px;
+                                        position: absolute;
+                                        width: 268px;
+                                        height: 54px;
+                                        left: calc(50% - 268px / 2);
+                                        bottom: 24px;
+                                        border-top: 1px solid #FFFCFA;
+
+                                        > span {
+                                            width: 214px;
+                                            height: 38px;
+                                            font-family: 'Nunito Sans';
+                                            font-style: normal;
+                                            font-weight: 600;
+                                            font-size: 16px;
+                                            line-height: 120%;
+                                            color: #FFFCFA;
+                                            flex: none;
+                                            order: 0;
+                                            flex-grow: 1;
+
+                                            display: -webkit-box;
+                                            -webkit-line-clamp: 2;
+                                            -webkit-box-orient: vertical;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+
+                                        }
+
+                                        > .go-to-media {
+                                            /* Icon buttons */
+
+                                            /* Auto layout */
+                                            display: flex;
+                                            flex-direction: row;
+                                            justify-content: center;
+                                            align-items: center;
+                                            width: 38px;
+                                            height: 38px;
+                                            background-color: #930039;
+                                            background-image: url("/img/icons/arrow-up.svg");
+                                            background-position: center center;
+                                            background-repeat: no-repeat;
+                                            border-radius: 95px;
+                                            /* Inside auto layout */
+                                            flex: none;
+                                            order: 1;
+                                            flex-grow: 0;
+                                        }
+                                    }
+                                }
+                            }
+
+                            &.swiper-running-line {
+                                margin-top: 0;
+                            }
+                        }
+
+                        .section-pagination {
+                            display: flex;
+                            flex-direction: row;
+                        }
+
+                        .swiper-button-prev {
+                            box-sizing: border-box;
+                            position: static;
+                            display: inline-block;
+                            padding: 8px;
+                            margin: 0;
+                            width: 38px;
+                            height: 38px;
+                            background-color: #FFFCFA;
+                            background-image: url("/img/icons/arrow-prew.svg");
+                            background-repeat: no-repeat;
+                            background-position: center center;
+                            border: 1px solid #930039;
+                            border-radius: 95px;
+                            flex-basis: 38px;
+                            flex-grow: 0;
+                            flex-shrink: 0;
+
+                        }
+
+                        .swiper-button-next {
+                            box-sizing: border-box;
+                            position: static;
+                            display: inline-block;
+                            padding: 8px;
+                            margin: 0 8px;
+                            width: 38px;
+                            height: 38px;
+                            background-color: #FFFCFA;
+                            background-image: url("/img/icons/arrow-next.svg");
+                            background-repeat: no-repeat;
+                            background-position: center center;
+                            border: 1px solid #930039;
+                            border-radius: 95px;
+                            flex-basis: 38px;
+                            flex-grow: 0;
+                            flex-shrink: 0;
+
+                        }
+
+                        .swiper-navigation-icon {
+                            display: none;
+                        }
+
+                        .swiper-pagination-progressbar {
+                            margin-top: 19px;
+                            position: static;
+                            height: 1px;
+                            background-color: #D9D0D1;
+                            flex: none;
+                            order: 0;
+                            align-self: stretch;
+                            flex-grow: 0;
+
+                            > .swiper-pagination-progressbar-fill {
+                                height: 1px;
+                                background-color: #42202D;
+                                flex: none;
+                                order: 1;
+                                flex-grow: 0;
+
+                            }
+                        }
+                    }
+
+                    > .section-hero {
+                        display: none;
+                    }
+                }
+
+                &.bestsellers,
+                &.novelty,
+                &.media {
+                    > .section-content {
+                        display: flex;
+                        flex-direction: row;
+                        flex-wrap: wrap;
+                        > .section-inner-content {
+                            width: 100%;
+                        }
+                        .swiper {
+                            flex: none;
+                            max-width: 100%;
+                            & .swiper-wrapper {
+                                & .swiper-slide {
+                                    > .product-image {
+                                        max-width: 300px;
+                                        > .picture-container {
+                                            width: 300px;
+                                            height: 375px;
+                                            > picture {
+                                                width: 300px;
+                                                display: block;
+                                                > source {
+                                                    display: block;
+                                                }
+                                                > img {
+                                                    display: block;
+                                                    max-width: 300px;
+                                                    max-height: 375px;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        .swiper-pagination-progressbar {
+                            margin-top: 19px;
+                            position: static;
+                            height: 1px;
+                            flex: none;
+                            order: 0;
+                            align-self: stretch;
+                            flex-grow: 1;
+                            width: auto;
+                        }
+                    }
+                }
+
+                &.partners-logos {
+                    padding-top: 0;
+                }
+
+                &.influencers-trust {
+                    padding: 40px 16px;
+                    gap: 32px;
+                    background: #930039;
+                    flex: none;
+                    order: 5;
+                    align-self: stretch;
+                    flex-grow: 0;
+                    z-index: 5;
+
+                    > .section-content {
+                        display: flex;
+                        flex-direction: row;
+                        flex-wrap: wrap;
+                    }
+                    h2 {
+                        font-family: 'Oswald';
+                        font-style: normal;
+                        font-weight: 400;
+                        font-size: 40px;
+                        line-height: 120%;
+                        text-transform: uppercase;
+                        color: #FFFCFA;
+                        flex: none;
+                        order: 0;
+                        align-self: stretch;
+                        flex-grow: 0;
+                    }
+
+                    .swiper {
+                        flex: none;
+                        max-width: 100%;
+                        .swiper-slide {
+                            height: 470px;
+
+                            .influencer-card {
+                                position: relative;
+                                background: #ffffff;
+                                height: inherit;
+
+                                > .user-propherties {
+                                    display: flex;
+                                    flex-direction: row;
+                                    align-items: center;
+                                    padding: 0px;
+                                    gap: 8px;
+                                    position: absolute;
+                                    width: 276px;
+                                    height: 48px;
+                                    left: 12px;
+                                    top: 12px;
+
+                                    > .user-avatar {
+                                        box-sizing: border-box;
+                                        width: 48px;
+                                        height: 48px;
+                                        background: #FFFCFA;
+                                        border: 1px solid #930039;
+                                        border-radius: 100px;
+                                        flex: none;
+                                        order: 0;
+                                        flex-grow: 0;
+                                        padding: 2px;
+                                    }
+
+                                    > .user-names {
+                                        /* Frame 1484583541 */
+
+                                        /* Auto layout */
+                                        display: flex;
+                                        flex-direction: column;
+                                        align-items: flex-start;
+                                        padding: 0px;
+                                        gap: 4px;
+
+                                        width: 220px;
+                                        height: 46px;
+
+
+                                        /* Inside auto layout */
+                                        flex: none;
+                                        order: 1;
+                                        flex-grow: 1;
+
+                                        > .user-name {
+                                            /* Іра Вахітова */
+
+                                            width: 220px;
+                                            height: 24px;
+
+                                            /* Headline/H4 */
+                                            font-family: 'Oswald';
+                                            font-style: normal;
+                                            font-weight: 400;
+                                            font-size: 20px;
+                                            line-height: 120%;
+                                            /* identical to box height, or 24px */
+                                            text-transform: uppercase;
+
+                                            /* Light */
+                                            color: #FFFCFA;
+
+
+                                            /* Inside auto layout */
+                                            flex: none;
+                                            order: 0;
+                                            align-self: stretch;
+                                            flex-grow: 0;
+
+                                        }
+
+                                        > .user-nickname {
+                                            /* @iravakhitova */
+
+                                            width: 220px;
+                                            height: 18px;
+
+                                            /* Body text/S-Regular */
+                                            font-family: 'Nunito Sans';
+                                            font-style: normal;
+                                            font-weight: 400;
+                                            font-size: 14px;
+                                            line-height: 130%;
+                                            /* or 18px */
+
+                                            /* Light */
+                                            color: #FFFCFA;
+
+
+                                            /* Inside auto layout */
+                                            flex: none;
+                                            order: 1;
+                                            align-self: stretch;
+                                            flex-grow: 0;
+
+                                        }
+                                    }
+                                }
+
+                                > .play-outline {
+                                    position: absolute;
+                                    width: 32px;
+                                    height: 32px;
+                                    left: calc(50% - 32px / 2);
+                                    top: calc(50% - 32px / 2);
+                                }
+
+                                > .influencer-product {
+                                    display: flex;
+                                    flex-direction: row;
+                                    justify-content: space-between;
+                                    align-items: flex-end;
+                                    padding: 0px;
+                                    gap: 8px;
+
+                                    position: absolute;
+                                    width: 276px;
+                                    height: 151px;
+                                    left: 12px;
+                                    bottom: 12px;
+
+
+                                    > .influencer-product-image {
+                                        /*width: 88px;*/
+                                        /*height: 151px;*/
+                                        display: flex;
+                                        justify-content: flex-end;
+
+                                        img {
+                                            flex: none;
+                                            order: 1;
+                                            flex-grow: 0;
+                                        }
+                                    }
+
+                                    > .influencer-product-text {
+                                        display: inline-flex;
+                                        flex-direction: column;
+                                        align-items: flex-start;
+                                        padding: 0px;
+                                        gap: 4px;
+                                        width: auto;
+                                        height: 46px;
+                                        flex: none;
+                                        order: 2;
+                                        flex-grow: 1;
+
+                                        > .influencer-product-name {
+                                            height: 24px;
+                                            font-family: 'Oswald';
+                                            font-style: normal;
+                                            font-weight: 400;
+                                            font-size: 20px;
+                                            line-height: 120%;
+                                            text-transform: uppercase;
+                                            color: #42202D;
+                                            flex: none;
+                                            order: 0;
+                                            align-self: stretch;
+                                            flex-grow: 0;
+                                        }
+
+                                        > .influencer-product-brand {
+                                            height: 18px;
+                                            font-family: 'Nunito Sans';
+                                            font-style: normal;
+                                            font-weight: 400;
+                                            font-size: 14px;
+                                            line-height: 130%;
+                                            color: #42202D;
+                                            flex: none;
+                                            order: 1;
+                                            align-self: stretch;
+                                            flex-grow: 0;
+                                        }
+                                    }
+                                }
+                            }
+
+                            .section-pagination {
+                                display: flex;
+                                flex-direction: row;
+                            }
+                        }
+                    }
+
+                    .swiper-button-prev {
+                        box-sizing: border-box;
+                        position: static;
+                        display: inline-block;
+                        padding: 8px;
+                        margin: 0;
+                        width: 38px;
+                        height: 38px;
+                        background-color: transparent;
+                        background-image: url("/img/icons/arrow-prew-white.svg");
+                        background-repeat: no-repeat;
+                        background-position: center center;
+                        border: 1px solid #FFFCFA;
+                        border-radius: 95px;
+                        flex-basis: 38px;
+                        flex-grow: 0;
+                        flex-shrink: 0;
+
+                    }
+
+                    .swiper-button-next {
+                        box-sizing: border-box;
+                        position: static;
+                        display: inline-block;
+                        padding: 8px;
+                        margin: 0 8px;
+                        width: 38px;
+                        height: 38px;
+                        background-color: transparent;
+                        background-image: url("/img/icons/arrow-next-white.svg");
+                        background-repeat: no-repeat;
+                        background-position: center center;
+                        border: 1px solid #FFFCFA;
+                        border-radius: 95px;
+                        flex-basis: 38px;
+                        flex-grow: 0;
+                        flex-shrink: 0;
+
+                    }
+
+                    .swiper-pagination-progressbar {
+                        margin-top: 19px;
+                        position: static;
+                        height: 1px;
+                        background-color: #E8A6C4;
+                        flex: none;
+                        order: 0;
+                        align-self: stretch;
+                        flex-grow: 1;
+                        width: auto;
+
+                        > .swiper-pagination-progressbar-fill {
+                            height: 1px;
+                            background-color: #FFFCFA;
+                            flex: none;
+                            order: 1;
+                            flex-grow: 0;
+
+                        }
+                    }
+
+                    .modal {
+                        display: none; /* Hidden by default */
+                        position: fixed; /* Stay in place */
+                        z-index: 10; /* Sit on top */
+                        left: 0;
+                        top: 0;
+                        width: 100%; /* Full width */
+                        height: 100%; /* Full height */
+                        overflow: auto; /* Enable scroll if needed */
+                        background-color: rgba(0, 0, 0, 0.5);
+                    }
+
+                    .modal-content {
+                        box-sizing: border-box;
+                        height: 100%;
+                        margin: auto;
+                        padding: 32px 16px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+
+                        > .video-wrapper {
+
+                            position: relative;
+
+                            video {
+                                width: calc(100vw - 32px);
+                                display: flex;
+                                align-items: center;
+                                border: 1px solid #ffffff;
+                            }
+                        }
+                    }
+
+                    .video-modal-close {
+                        width: 24px;
+                        height: 24px;
+                        position: absolute;
+                        top: 8px;
+                        right: 8px;
+                        color: #ffffff;
+                        font-size: 28px;
+                        font-weight: bold;
+                        border: 2px solid #ffffff;
+                        border-radius: 100%;
+                        text-align: center;
+                        line-height: 1;
+                        z-index: 10;
+                    }
+
+                    .video-modal-close:hover,
+                    .video-modal-close:focus {
+                        color: black;
+                        text-decoration: none;
+                        cursor: pointer;
+                    }
+                }
+
+                &.popular-categories {
+                    > .section-content {
+                        h2 {
+                            font-family: 'Oswald';
+                            font-style: normal;
+                            font-weight: 400;
+                            font-size: 40px;
+                            line-height: 120%;
+                            text-transform: uppercase;
+                            color: #42202D;
+                            margin-bottom: 32px;
+                        }
+                        > .section-content-container {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            padding: 0px;
+                            gap: 16px;
+                            nav.popular-categories-menu {
+                                margin: 32px 0;
+
+                                ul {
+                                    text-align: center;
+
+                                    li {
+                                        margin-bottom: 16px;
+
+                                        a {
+                                            /* ДЛЯ ТІЛА */
+
+                                            width: 344px;
+                                            height: 42px;
+
+                                            /* Headline/H2 */
+                                            font-family: 'Oswald';
+                                            font-style: normal;
+                                            font-weight: 400;
+                                            font-size: 32px;
+                                            line-height: 130%;
+                                            /* identical to box height, or 42px */
+                                            text-align: center;
+                                            text-transform: uppercase;
+
+                                            /* Dark */
+                                            color: #42202D;
+
+
+                                            /* Inside auto layout */
+                                            flex: none;
+                                            order: 0;
+                                            align-self: stretch;
+                                            flex-grow: 0;
+
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                &.popular-articles {
+                    article {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: flex-start;
+                        padding: 0px;
+                        gap: 8px;
+                        width: 300px;
+                        height: 492px;
+                        flex: none;
+                        order: 1;
+                        flex-grow: 0;
+
+                        > .article-content {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: flex-start;
+                            padding: 0px;
+                            width: 300px;
+                            height: 100px;
+                            flex: none;
+                            order: 1;
+                            align-self: stretch;
+                            flex-grow: 0;
+
+                            > .title-and-description {
+                                > h2 {
+                                    > a {
+                                        /* Eмульcія і кpeм: в чoму відміннocті і щo вибpaти? */
+
+                                        width: 300px;
+                                        height: 36px;
+
+                                        /* Headline/H5 */
+                                        font-family: 'Oswald';
+                                        font-style: normal;
+                                        font-weight: 400;
+                                        font-size: 16px;
+                                        line-height: 110%;
+                                        /* or 18px */
+                                        text-transform: uppercase;
+
+                                        /* Dark */
+                                        color: #42202D;
+
+
+                                        /* Inside auto layout */
+                                        flex: none;
+                                        order: 0;
+                                        align-self: stretch;
+                                        flex-grow: 0;
+
+                                        display: -webkit-box;
+                                        -webkit-line-clamp: 2;
+                                        -webkit-box-orient: vertical;
+                                        overflow: hidden;
+                                        text-overflow: ellipsis;
+                                    }
+                                }
+
+                                > .article-description {
+                                    width: 300px;
+                                    height: 32px;
+                                    font-family: 'Nunito Sans';
+                                    font-style: normal;
+                                    font-weight: 400;
+                                    font-size: 12px;
+                                    line-height: 130%;
+                                    color: #42202D;
+                                    flex: none;
+                                    order: 1;
+                                    align-self: stretch;
+                                    flex-grow: 0;
+                                    margin: 10px 0;
+                                }
+                            }
+
+                            > .data-and-author {
+                                height: 16px;
+                                font-family: 'Nunito Sans';
+                                font-style: normal;
+                                font-weight: 400;
+                                font-size: 12px;
+                                line-height: 130%;
+                                display: flex;
+                                align-items: flex-end;
+                                color: #896C76;
+                                flex: none;
+                                order: 2;
+                                flex-grow: 0;
+
+                            }
+                        }
+
+                        &.article-card {
+                            position: relative;
+                            width: 300px;
+                            height: 492px;
+                            background: #FFFCFA;
+                            flex: none;
+                            order: 0;
+                            flex-grow: 0;
+
+                            > .article-content {
+                                box-sizing: border-box;
+                                height: 100%;
+                                display: flex;
+                                flex-direction: column;
+                                justify-content: space-between;
+                                align-items: flex-start;
+                                padding: 16px 24px;
+                                gap: 4px;
+                                position: absolute;
+                                /*left: 16px;*/
+                                /*right: 16px;*/
+                                /*top: 24px;*/
+                                /*bottom: 24px;*/
+
+                                > .data-and-author {
+                                    flex: none;
+                                    order: 0;
+                                    flex-grow: 0;
+                                    font-family: 'Nunito Sans';
+                                    font-style: normal;
+                                    font-weight: 400;
+                                    font-size: 12px;
+                                    line-height: 130%;
+                                    color: #FFFCFA;
+                                }
+
+                                > .title-and-description {
+                                    display: flex;
+                                    flex-direction: column;
+                                    align-items: flex-start;
+                                    padding: 0px;
+                                    gap: 8px;
+                                    margin: 0 auto;
+                                    width: 268px;
+                                    height: 98px;
+                                    flex: none;
+                                    order: 1;
+                                    align-self: stretch;
+                                    flex-grow: 0;
+
+                                    > h2 {
+                                        a {
+                                            /* Дієві поради та добірка засобів для попередження старіння шкіри. */
+
+                                            width: 268px;
+                                            height: 58px;
+
+                                            /* Headline/H3 */
+                                            font-family: 'Oswald';
+                                            font-style: normal;
+                                            font-weight: 400;
+                                            font-size: 24px;
+                                            line-height: 120%;
+                                            /* or 29px */
+                                            text-transform: uppercase;
+
+                                            /* Light */
+                                            color: #FFFCFA;
+
+
+                                            /* Inside auto layout */
+                                            flex: none;
+                                            order: 0;
+                                            align-self: stretch;
+                                            flex-grow: 0;
+
+                                            display: -webkit-box;
+                                            -webkit-line-clamp: 2;
+                                            -webkit-box-orient: vertical;
+                                            overflow: hidden;
+                                            text-overflow: ellipsis;
+                                        }
+                                    }
+
+                                    > .article-description {
+                                        width: 268px;
+                                        height: 32px;
+                                        font-family: 'Nunito Sans';
+                                        font-style: normal;
+                                        font-weight: 400;
+                                        font-size: 12px;
+                                        line-height: 130%;
+                                        margin: 0;
+                                        color: #FFFCFA;
+                                        flex: none;
+                                        order: 1;
+                                        align-self: stretch;
+                                        flex-grow: 0;
+
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                &.consultation-cosmetologist {
+                    > .section-content {
+                        > .consultation-cosmetologist-header {
+                            > h2 {
+                                width: 344px;
+                                height: 96px;
+                                font-family: 'Oswald';
+                                font-style: normal;
+                                font-weight: 400;
+                                font-size: 40px;
+                                line-height: 120%;
+                                text-transform: uppercase;
+                                color: #FFFCFA;
+                            }
+
+                            > .social-links {
+                                display: flex;
+                                flex-direction: row;
+                                align-items: center;
+                                padding: 0px;
+                                gap: 16px;
+                                width: 144px;
+                                height: 24px;
+                                flex: none;
+                                order: 1;
+                                flex-grow: 0;
+                                margin-top: 24px;
+
+                                > a {
+                                    display: block;
+                                    width: 24px;
+                                    height: 24px;
+                                    flex: none;
+                                    order: 0;
+                                    flex-grow: 0;
+
+                                    &.social-telegram {
+                                        background: url("/img/icons/social-telegram.svg") no-repeat center center;
+                                    }
+
+                                    &.social-instagram {
+                                        background: url("/img/icons/social-instagram.svg") no-repeat center center;
+                                    }
+
+                                    &.social-facebook {
+                                        background: url("/img/icons/social-facebook.svg") no-repeat center center;
+                                    }
+
+                                    &.social-zoom {
+                                        background: url("/img/icons/social-zoom.svg") no-repeat center center;
+                                    }
+                                }
+                            }
+                        }
+                        > .steps {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: flex-start;
+                            padding: 0px;
+                            gap: 48px;
+                            width: 344px;
+                            flex: none;
+                            order: 2;
+                            align-self: stretch;
+                            flex-grow: 0;
+                            z-index: 2;
+                            > .steps-wrapper {
+                                display: flex;
+                                flex-direction: column;
+                                align-items: flex-end;
+                                padding: 0px;
+                                gap: 32px;
+                                width: 344px;
+                                flex: none;
+                                order: 0;
+                                flex-grow: 0;
+
+                                > ol {
+                                    margin: 0;
+                                    counter-reset: item;
+                                    display: flex;
+                                    flex-direction: column;
+                                    align-items: flex-end;
+                                    padding: 0px;
+                                    gap: 32px;
+                                    width: 344px;
+                                    flex: none;
+                                    order: 0;
+                                    flex-grow: 0;
+
+                                    > li {
+                                        list-style-type: none;
+                                        display: flex;
+                                        flex-direction: row;
+                                        align-items: center;
+                                        padding: 0px;
+                                        gap: 8px 16px;
+                                        width: 344px;
+                                        flex: none;
+                                        order: 0;
+                                        align-self: stretch;
+                                        flex-grow: 0;
+                                        flex-wrap: wrap;
+
+                                        &::before {
+                                            content: "0" counter(item);
+                                            counter-increment: item;
+                                            box-sizing: border-box;
+                                            display: inline-flex;
+                                            flex-direction: row;
+                                            justify-content: center;
+                                            align-items: center;
+                                            padding: 16px;
+                                            gap: 10px;
+                                            width: 36px;
+                                            height: 36px;
+                                            border: 1px solid #FFFCFA;
+                                            border-radius: 100px;
+                                            flex: none;
+                                            order: 0;
+                                            flex-grow: 0;
+                                            font-family: 'Nunito Sans';
+                                            font-style: normal;
+                                            font-weight: 400;
+                                            font-size: 14px;
+                                            line-height: 130%;
+                                            color: #FFFCFA;
+                                        }
+
+                                        > h3 {
+                                            height: 29px;
+                                            font-family: 'Oswald';
+                                            font-style: normal;
+                                            font-weight: 400;
+                                            font-size: 24px;
+                                            line-height: 120%;
+                                            text-transform: uppercase;
+                                            color: #FFFCFA;
+
+                                        }
+
+                                        > p {
+                                            box-sizing: border-box;
+                                            width: 100%;
+                                            margin: 0;
+                                            padding: 0 0 0 52px;
+                                            font-family: 'Nunito Sans';
+                                            font-style: normal;
+                                            font-weight: 400;
+                                            font-size: 14px;
+                                            line-height: 130%;
+                                            color: #FFFCFA;
+                                            flex: none;
+                                            order: 0;
+                                            flex-grow: 1;
+
+                                        }
+                                    }
+                                }
+                            }
+
+                            > button {
+                                box-sizing: border-box;
+                                display: flex;
+                                flex-direction: row;
+                                justify-content: center;
+                                align-items: center;
+                                padding: 10px 24px;
+                                gap: 4px;
+                                width: 344px;
+                                height: 38px;
+                                background: #FFFCFA;
+                                border: 1px solid #930039;
+                                border-radius: 100px;
+
+                                > span {
+                                    width: 191px;
+                                    height: 18px;
+                                    font-family: 'Nunito Sans';
+                                    font-style: normal;
+                                    font-weight: 600;
+                                    font-size: 14px;
+                                    line-height: 130%;
+                                    text-align: center;
+                                    color: #930039;
+                                }
+                            }
+                        }
+                    }
+                }
+
+                &.choosing-beautician {
+                    > .section-content {
+                        display: flex;
+                        flex-direction: row;
+                        flex-wrap: wrap;
+
+                        > .swiper {
+                            flex: none;
+                            width: 100%;
+                            .swiper-wrapper {
+                                .swiper-slide {
+                                    > .product-image {
+                                        > a.bestseller-badge {
+                                            box-sizing: border-box;
+                                            display: flex;
+                                            flex-direction: row;
+                                            justify-content: center;
+                                            align-items: center;
+                                            padding: 4px 8px;
+                                            gap: 4px;
+                                            position: absolute;
+                                            width: 187px;
+                                            height: 24px;
+                                            left: 12px;
+                                            top: 12px;
+                                            background: rgba(255, 255, 255, 0.2);
+                                            border: 1px solid #D9D0D1;
+                                            backdrop-filter: blur(15px);
+                                            /* Note: backdrop-filter has minimal browser support */
+                                            border-radius: 100px;
+
+                                            > span {
+                                                height: 16px;
+                                                font-family: 'Nunito Sans';
+                                                font-style: normal;
+                                                font-weight: 600;
+                                                font-size: 12px;
+                                                line-height: 130%;
+                                                /* identical to box height, or 16px */
+                                                display: flex;
+                                                align-items: flex-end;
+                                                text-align: center;
+                                                text-transform: uppercase;
+                                                color: #42202D;
+                                                flex: none;
+                                                order: 1;
+                                                flex-grow: 0;
+
+                                            }
+                                        }
+                                        > .picture-container {
+                                            width: 300px;
+                                            height: 375px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        .swiper-pagination-progressbar {
+                            margin-top: 19px;
+                            position: static;
+                            height: 1px;
+                            background-color: #E8A6C4;
+                            flex: none;
+                            order: 0;
+                            align-self: stretch;
+                            flex-grow: 1;
+                            width: auto;
+                        }
+                    }
+                }
+
+                &.about-us {
+                    position: relative;
+                    background: linear-gradient(180deg, #ECECEE 0%, #FDFEFF 100%);
+                    flex: none;
+                    order: 10;
+                    align-self: stretch;
+                    flex-grow: 0;
+                    z-index: 10;
+                    > .section-content {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                        gap: 10px;
+                        > .description {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            padding: 0px;
+                            gap: 24px;
+                            width: 344px;
+                            height: auto;
+                            margin-top: 40px;
+
+                            > .logo {
+                                width: 32px;
+                                height: 32px;
+                                flex: none;
+                                order: 0;
+                                flex-grow: 0;
+
+                            }
+
+                            > h2.title {
+                                width: 344px;
+                                height: 58px;
+                                font-family: 'Oswald';
+                                font-style: normal;
+                                font-weight: 400;
+                                font-size: 24px;
+                                line-height: 120%;
+                                /* or 29px */
+                                text-align: center;
+                                text-transform: uppercase;
+                                color: #42202D;
+                                flex: none;
+                                order: 1;
+                                align-self: stretch;
+                                flex-grow: 0;
+
+                            }
+
+                            > div.content {
+                                display: flex;
+                                flex-direction: column;
+                                align-items: center;
+                                padding: 0px;
+                                gap: 16px;
+                                width: 344px;
+                                flex: none;
+                                order: 2;
+                                align-self: stretch;
+                                flex-grow: 0;
+
+                                > p {
+                                    width: 344px;
+                                    height: 72px;
+                                    font-family: 'Nunito Sans';
+                                    font-style: normal;
+                                    font-weight: 400;
+                                    font-size: 14px;
+                                    line-height: 130%;
+                                    text-align: center;
+                                    color: #42202D;
+                                    flex: none;
+                                    order: 0;
+                                    align-self: stretch;
+                                    flex-grow: 0;
+
+                                }
+
+                                > a.more-about-us {
+                                    /* Button */
+
+                                    box-sizing: border-box;
+
+                                    /* Auto layout */
+                                    display: flex;
+                                    flex-direction: row;
+                                    justify-content: center;
+                                    align-items: center;
+                                    padding: 10px 24px;
+                                    gap: 4px;
+
+                                    width: 151px;
+                                    height: 38px;
+
+                                    /* Dark */
+                                    border: 1px solid #42202D;
+                                    border-radius: 100px;
+
+                                    /* Inside auto layout */
+                                    flex: none;
+                                    order: 1;
+                                    flex-grow: 0;
+
+                                    > span {
+                                        /* Text */
+
+                                        width: 103px;
+                                        height: 18px;
+
+                                        /* Body text/S-SemiBold */
+                                        font-family: 'Nunito Sans';
+                                        font-style: normal;
+                                        font-weight: 600;
+                                        font-size: 14px;
+                                        line-height: 130%;
+                                        /* or 18px */
+                                        text-align: center;
+
+                                        /* Dark */
+                                        color: #42202D;
+
+
+                                        /* Inside auto layout */
+                                        flex: none;
+                                        order: 1;
+                                        flex-grow: 0;
+
+                                    }
+                                }
+                            }
+                        }
+                        > .image {
+                            /*position: absolute;*/
+                            /*top: 314px;*/
+                            /*left: 0;*/
+                            /*z-index: 1;*/
+                        }
+                    }
+                }
+                &.join-instagram {
+                    > .section-content {
+                        > .join-instagram-content {
+                            display: flex;
+                            flex-direction: row;
+                            align-items: flex-start;
+                            padding: 0px;
+                            gap: 16px;
+
+                            width: 344px;
+                            height: 128px;
+                            flex: none;
+                            order: 0;
+                            align-self: stretch;
+                            flex-grow: 0;
+
+                            > .content {
+                                display: flex;
+                                flex-direction: column;
+                                align-items: flex-start;
+                                padding: 0px;
+                                gap: 8px;
+                                width: 206px;
+                                height: 128px;
+                                flex: none;
+                                order: 0;
+                                flex-grow: 1;
+
+                                > h2 {
+                                    height: 96px;
+                                    font-family: 'Oswald';
+                                    font-style: normal;
+                                    font-weight: 400;
+                                    font-size: 40px;
+                                    line-height: 120%;
+                                    text-transform: uppercase;
+                                    color: #42202D;
+
+                                }
+
+                                > .caption {
+                                    display: flex;
+                                    flex-direction: row;
+                                    align-items: center;
+                                    padding: 0px;
+                                    gap: 8px;
+                                    width: 206px;
+                                    height: 24px;
+
+                                }
+                            }
+
+                            > .icon-button {
+                                display: flex;
+                                flex-direction: row;
+                                justify-content: center;
+                                align-items: center;
+                                width: 38px;
+                                height: 38px;
+                                background: #930039;
+                                border-radius: 95px;
+                                &.tablet, .desktop {
+                                    display: none;
+                                }
+                            }
+                        }
+                        > .swiper {
+                            flex: none;
+                            > .swiper-wrapper {
+                                margin: 32px 0 0 0;
+                                > .swiper-slide {
+                                    width: 300px;
+                                    height: 446px;
+                                }
+                            }
+                        }
+                    }
+                }
+                &.faq {
+                    > .section-content {
+                        > .faq-wrapper {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: flex-start;
+                            padding: 32px 0px;
+                            gap: 32px;
+                            flex: none;
+                            order: 1;
+                            flex-grow: 0;
+
+                            > .faq-item {
+                                box-sizing: border-box;
+                                display: flex;
+                                flex-direction: column;
+                                align-items: flex-start;
+                                padding: 8px 0px 0px 0px;
+                                flex: none;
+                                order: 0;
+                                flex-grow: 0;
+                                border-top: 1px solid #42202D;
+
+                                > a.question {
+                                    display: flex;
+                                    flex-direction: column;
+                                    align-items: flex-start;
+                                    padding: 0px 24px 0px 0px;
+                                    gap: 8px;
+                                    flex: none;
+                                    order: 0;
+                                    align-self: stretch;
+                                    flex-grow: 0;
+                                    background: url("/img/icons/plus.svg") no-repeat right center;
+                                    font-family: 'Nunito Sans';
+                                    font-style: normal;
+                                    font-weight: 600;
+                                    font-size: 16px;
+                                    line-height: 120%;
+                                    color: #42202D;
+                                }
+
+                                > p.answer {
+                                    visibility: hidden;
+                                    height: 0;
+                                    font-family: 'Nunito Sans';
+                                    font-style: normal;
+                                    font-weight: 400;
+                                    font-size: 14px;
+                                    line-height: 130%;
+                                    color: #42202D;
+                                    margin: 0;
+                                    padding: 0;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        footer {
+            box-sizing: border-box;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 36px 16px 16px;
+            isolation: isolate;
+            width: 100%;
+            height: 1048px;
+            background: #930039;
+            flex: none;
+            order: 13;
+            align-self: stretch;
+            flex-grow: 0;
+            z-index: 13;
+            overflow: hidden;
+
+            > .footer-image {
+                > picture {
+                    display: block;
+                    width: 100%;
+
+                    > img {
+                        display: block;
+                        width: 100%;
+                    }
+                }
+            }
+
+            > .footer-content {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 0px;
+                gap: 36px;
+                height: 478px;
+                width: 100%;
+                > .footer-content-top {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    padding: 0px;
+                    gap: 36px;
+                    height: 478px;
+                    width: 100%;
+                    > .footer-menu {
+                        width: 100%;
+                        > ul.footer-main-menu {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: flex-start;
+                            padding: 0px;
+                            gap: 32px;
+                            width: 100%;
+                            > li {
+                                display: flex;
+                                flex-direction: column;
+                                align-items: flex-start;
+                                padding: 8px 0 0 0;
+                                border-top: 1px solid #E8A6C4;
+                                width: 100%;
+                                height: 24px;
+                                background: url("/img/icons/plus-light.svg") no-repeat right center;
+                                flex: none;
+                                order: 0;
+                                align-self: stretch;
+                                flex-grow: 0;
+                                width: 100%;
+                                a {
+                                    /* Категорії */
+
+                                    width: 296px;
+                                    height: 24px;
+
+                                    /* Body text/M-SemiBold */
+                                    font-family: 'Nunito Sans';
+                                    font-style: normal;
+                                    font-weight: 600;
+                                    font-size: 16px;
+                                    line-height: 130%;
+                                    /* or 19px */
+
+                                    /* Light */
+                                    color: #FFFCFA;
+
+                                    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+                                    /* Inside auto layout */
+                                    flex: none;
+                                    order: 0;
+                                    flex-grow: 1;
+
+                                }
+
+                                > ul.footer-sub-menu {
+                                    height: 0;
+                                    visibility: hidden;
+
+                                    > li {
+                                        height: 0;
+                                        visibility: hidden;
+
+                                        > a {
+                                            display: block;
+                                            height: 0;
+                                            visibility: hidden;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    > .contact-information {
+                        border-top: 1px solid #E8A6C4;
+                        padding-top: 16px;
+
+                        > h4 {
+                            width: 344px;
+                            height: 19px;
+                            font-family: 'Nunito Sans';
+                            font-style: normal;
+                            font-weight: 600;
+                            font-size: 16px;
+                            line-height: 120%;
+                            color: #FFFCFA;
+                        }
+
+                        > .contact-information-wrapper {
+                            display: flex;
+                            flex-direction: column;
+                            align-items: flex-start;
+                            gap: 16px;
+                            width: 344px;
+                            height: 104px;
+                            flex: none;
+                            order: 1;
+                            align-self: stretch;
+                            flex-grow: 0;
+                            padding-top: 24px;
+
+                            > div {
+                                width: 310px;
+                                height: 19px;
+                                font-family: 'Nunito Sans';
+                                font-style: normal;
+                                font-weight: 400;
+                                font-size: 16px;
+                                line-height: 120%;
+                                /* or 19px */
+                                display: flex;
+                                align-items: center;
+                                color: #FFFCFA;
+                                padding-left: 34px;
+
+                                &.location {
+                                    background: url("/img/icons/location.svg") no-repeat left center;
+                                }
+
+                                &.phone {
+                                    background: url("/img/icons/phone.svg") no-repeat left center;
+                                }
+
+                                &.email {
+                                    background: url("/img/icons/mail.svg") no-repeat left center;
+                                }
+                            }
+                        }
+                    }
+
+                    > .language {
+                        > label {
+                            font-family: 'Nunito Sans';
+                            font-style: normal;
+                            font-weight: 400;
+                            font-size: 16px;
+                            line-height: 120%;
+                            display: flex;
+                            align-items: center;
+                            color: #FFFCFA;
+                        }
+
+                        > select {
+                            /* Dropdown */
+                            box-sizing: border-box;
+                            display: flex;
+                            flex-direction: row;
+                            justify-content: center;
+                            align-items: center;
+                            padding: 10px 16px;
+                            gap: 8px;
+                            width: 92px;
+                            height: 38px;
+                            color: #FFFCFA;
+                            border: 1px solid #FFFCFA;
+                            border-radius: 100px;
+                            background-color: #930039;
+
+                            -webkit-appearance: none;
+                            -moz-appearance: none;
+                            appearance: none;
+                            background-image: url("/img/icons/chevron-down.svg");
+                            background-repeat: no-repeat;
+                            background-position: 52px center;
+
+                            > option {
+                                width: 50%;
+                                height: 17px;
+                                font-family: 'Nunito Sans';
+                                font-style: normal;
+                                font-weight: 600;
+                                font-size: 14px;
+                                line-height: 120%;
+                                color: #FFFCFA;
+                                background: #930039;
+
+                            }
+                        }
+                    }
+
+                    > .footer-social {
+                        display: flex;
+                        flex-direction: column;
+                        align-items: flex-start;
+                        padding: 0px;
+                        gap: 24px;
+                        width: 344px;
+                        height: 81px;
+
+                        > h4 {
+                            width: 344px;
+                            height: 19px;
+                            font-family: 'Nunito Sans';
+                            font-style: normal;
+                            font-weight: 600;
+                            font-size: 16px;
+                            line-height: 120%;
+                            color: #FFFCFA;
+
+                        }
+
+                        > .footer-social-wrapper {
+                            display: flex;
+                            flex-direction: row;
+                            align-items: center;
+                            padding: 0px;
+                            gap: 10px;
+                            width: 182px;
+                            height: 38px;
+
+                            > a {
+                                box-sizing: border-box;
+                                display: flex;
+                                flex-direction: row;
+                                justify-content: center;
+                                align-items: center;
+                                padding: 8px;
+                                width: 38px;
+                                height: 38px;
+                                border: 1px solid #930039;
+                                border-radius: 95px;
+
+                                &.instagram {
+                                    background-image: url("/img/icons/footer-instagram.svg");
+                                }
+
+                                &.telegram {
+                                    background-image: url("/img/icons/footer-telegram.svg");
+                                }
+
+                                &.youtube {
+                                    background-image: url("/img/icons/footer-youtube.svg");
+                                }
+
+                                &.facebook {
+                                    background-image: url("/img/icons/footer-facebook.svg");
+                                }
+                            }
+                        }
+                    }
+                }
+
+                > .footer-social {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    padding: 0px;
+                    gap: 24px;
+                    width: 344px;
+                    height: 81px;
+                    > h4 {
+                        width: 344px;
+                        height: 19px;
+                        font-family: 'Nunito Sans';
+                        font-style: normal;
+                        font-weight: 600;
+                        font-size: 16px;
+                        line-height: 120%;
+                        color: #FFFCFA;
+
+                    }
+                    > .footer-social-wrapper {
+                        display: flex;
+                        flex-direction: row;
+                        align-items: center;
+                        padding: 0px;
+                        gap: 10px;
+                        width: 182px;
+                        height: 38px;
+                        > a {
+                            box-sizing: border-box;
+                            display: flex;
+                            flex-direction: row;
+                            justify-content: center;
+                            align-items: center;
+                            padding: 8px;
+                            width: 38px;
+                            height: 38px;
+                            border: 1px solid #930039;
+                            border-radius: 95px;
+                            &.instagram {
+                                background-image: url("/img/icons/footer-instagram.svg");
+                            }
+                            &.telegram {
+                                background-image: url("/img/icons/footer-telegram.svg");
+                            }
+                            &.youtube {
+                                background-image: url("/img/icons/footer-youtube.svg");
+                            }
+                            &.facebook {
+                                background-image: url("/img/icons/footer-facebook.svg");
+                            }
+                        }
+                    }
+                }
+            }
+
+            > .footer-content-bottom {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 0px;
+                gap: 16px;
+                width: 100%;
+                height: 174px;
+                > .footer-logo {
+                    width: 100%;
+                    picture {
+                        img {
+                            width: 100%;
+                            height: auto;
+                        }
+                    }
+                }
+                > .footer-content-bottom-wrapper {
+                    border-top: 1px solid #E8A6C4;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    padding: 0px;
+                    gap: 16px;
+                    width: 100%;
+                    height: 88px;
+
+                    > .payments-logos {
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: space-between;
+                        align-items: center;
+                        padding: 16px 0;
+                        gap: 10px;
+                        width: 100%;
+                        height: 24px;
+                        border-bottom: 1px solid #E8A6C4;
+
+                        img {
+                            margin: 0 auto;
+                            width: 46px;
+                            height: 18px;
+                        }
+                    }
+
+                    > .copyrights {
+                        display: flex;
+                        flex-direction: row;
+                        justify-content: space-between;
+                        align-items: flex-start;
+                        padding: 0px;
+                        gap: 25px;
+                        width: 100%;
+                        height: 16px;
+
+                        > div {
+                            margin: 0 auto;
+                            height: 16px;
+                            font-family: 'Nunito Sans';
+                            font-style: normal;
+                            font-weight: 400;
+                            font-size: 12px;
+                            line-height: 130%;
+                            text-align: center;
+                            color: #E8A6C4;
+                            > a {
+                                margin: 0 auto;
+                                height: 16px;
+                                font-family: 'Nunito Sans';
+                                font-style: normal;
+                                font-weight: 400;
+                                font-size: 12px;
+                                line-height: 130%;
+                                text-align: center;
+                                color: #E8A6C4;
+                            }
+                        }
+
+                    }
+                }
+            }
+        }
+    }
+}
